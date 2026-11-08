@@ -77,7 +77,8 @@ PRODUCT_PACKAGES += \
     libexynoscamera3 \
     libgui_vendor \
     libcsc \
-    libhwjpeg
+    libhwjpeg \
+    libsecril_shim
 
 # ConfigStore
 PRODUCT_PACKAGES += \
