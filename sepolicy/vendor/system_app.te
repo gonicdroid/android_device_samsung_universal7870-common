@@ -11,6 +11,9 @@ allow system_app {
     hal_vibrator_default
 }:binder call;
 
+# Zram
+r_dir_file(system_app, sysfs_zram)
+
 # Suppress harmless proc access & service lookups from Settings
 dontaudit system_app proc_pagetypeinfo:file r_file_perms;
 dontaudit system_app {
