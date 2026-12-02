@@ -14,6 +14,10 @@ allow fmd self:global_capability_class_set net_admin;
 allow fmd bluetooth_device:chr_file rw_file_perms;
 allow fmd sysfs_bluetooth_writable:file rw_file_perms;
 
+# When Bluetooth is enabled, tunnel FM HCI commands through hal_bluetooth_default
+# via the abstract SOCK_SEQPACKET socket (@bt_fm_hci, SELinux class unix_stream_socket).
+allow fmd hal_bluetooth_default:unix_stream_socket { connectto read write };
+
 # Firmware image (/vendor/firmware).
 r_dir_file(fmd, vendor_file)
 

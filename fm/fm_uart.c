@@ -9,11 +9,16 @@
 #endif
 #include "fm_uart.h"
 
+#include <ctype.h>
+#include <dirent.h>
 #include <errno.h>
 #include <fcntl.h>
 #include <poll.h>
+#include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+#include <strings.h>
+#include <sys/stat.h>
 #include <termios.h>
 #include <time.h>
 #include <unistd.h>
@@ -252,6 +257,100 @@ static int transport_wait_event(void *priv, uint8_t *evt, int evtsz, int timeout
     return hci_recv(u, evt, evtsz, timeout_ms);
 }
 
+static int scan_hcd_prefix(const char *dir, const char *prefix,
+                           char *out, size_t outsz)
+{
+    DIR *dp;
+    struct dirent *ent;
+    size_t plen = strlen(prefix);
+
+    dp = opendir(dir);
+    if (!dp)
+        return -1;
+    while ((ent = readdir(dp)) != NULL) {
+        size_t nlen = strlen(ent->d_name);
+        if (nlen >= plen && nlen > 4 &&
+            strncasecmp(ent->d_name, prefix, plen) == 0 &&
+            strcasecmp(ent->d_name + nlen - 4, ".hcd") == 0) {
+            snprintf(out, outsz, "%s/%s", dir, ent->d_name);
+            closedir(dp);
+            return 0;
+        }
+    }
+    closedir(dp);
+    return -1;
+}
+
+static int find_hcd_in_dir(const char *dir, const char *chip_id,
+                           char *out, size_t outsz)
+{
+    char prefix[64];
+    size_t len;
+
+    if (chip_id && chip_id[0]) {
+        snprintf(prefix, sizeof(prefix), "%s", chip_id);
+        if (scan_hcd_prefix(dir, prefix, out, outsz) == 0)
+            return 0;
+
+        /* Mirror libbt-vendor's fallback: trim trailing revision digits/letters. */
+        len = strlen(prefix);
+        while (len > 3) {
+            char *p = prefix + len - 1;
+            while (len > 3 && (isdigit((unsigned char)*p) || *p == 'M' || *p == 'm')) {
+                p--;
+                len--;
+            }
+            while (len > 3 && !isdigit((unsigned char)*p) && *p != 'M' && *p != 'm') {
+                p--;
+                len--;
+            }
+            if (len > 3) {
+                prefix[len] = 0;
+                if (scan_hcd_prefix(dir, prefix, out, outsz) == 0)
+                    return 0;
+            }
+        }
+    }
+
+    return scan_hcd_prefix(dir, "bcm4343", out, outsz);
+}
+
+static int resolve_fw_from_chip(struct fm_uart *u, const char *fw_dir,
+                                char *out, size_t outsz)
+{
+    uint8_t resp[260];
+    char local[256];
+    char chip_id[64] = "";
+    const char *p;
+    int rc;
+    size_t i, j;
+
+    rc = hci_command(u, HCI_READ_LOCAL_NAME, NULL, 0, resp, sizeof(resp), 2000);
+    if (rc > 1) {
+        int n = rc - 1;
+        if (n > (int)sizeof(local) - 1)
+            n = (int)sizeof(local) - 1;
+        memcpy(local, resp + 1, (size_t)n);
+        local[n] = 0;
+        for (i = 0; local[i]; i++)
+            local[i] = (char)toupper((unsigned char)local[i]);
+
+        if ((p = strstr(local, "BCM")) != NULL) {
+            for (j = 0; p[j] && isalnum((unsigned char)p[j]) && j < sizeof(chip_id) - 1; j++)
+                chip_id[j] = p[j];
+            chip_id[j] = 0;
+        } else if ((p = strstr(local, "4343")) != NULL) {
+            snprintf(chip_id, sizeof(chip_id), "BCM");
+            j = 3;
+            for (i = 0; p[i] && isalnum((unsigned char)p[i]) && j < sizeof(chip_id) - 1; i++)
+                chip_id[j++] = p[i];
+            chip_id[j] = 0;
+        }
+    }
+
+    return find_hcd_in_dir(fw_dir, chip_id, out, outsz);
+}
+
 static int download_firmware(struct fm_uart *u, const char *firmware)
 {
     uint8_t rec[260], resp[64];
@@ -290,6 +389,9 @@ struct fm_uart *fm_uart_open(const char *tty, const char *rfkill,
                              const char *lna, const char *firmware)
 {
     struct fm_uart *u;
+    struct stat st;
+    char resolved_fw[256];
+    const char *fw_path = firmware;
     uint8_t resp[260];
     int rc, saved;
 
@@ -302,15 +404,19 @@ struct fm_uart *fm_uart_open(const char *tty, const char *rfkill,
 
     /* The combo chip (and its UART) is shared with Bluetooth. Refuse to
      * take it over while the Bluetooth stack has it powered up. */
-    if (sysfs_read_int(u->rfkill_path) == 1) {
+    rc = sysfs_read_int(u->rfkill_path);
+    if (rc == 1) {
         free(u);
         errno = EBUSY;
         return NULL;
     }
 
-    /* Clean power cycle so the chip starts in its firmware download mode. */
-    sysfs_write(u->rfkill_path, "0");
-    uart_msleep(200);
+    /* Clean power cycle if not already powered down so the chip starts in
+     * its firmware download mode. */
+    if (rc != 0) {
+        sysfs_write(u->rfkill_path, "0");
+        uart_msleep(200);
+    }
     if (sysfs_write(u->rfkill_path, "1") < 0)
         goto fail;
     uart_msleep(300);
@@ -323,7 +429,12 @@ struct fm_uart *fm_uart_open(const char *tty, const char *rfkill,
         goto fail;
     if (hci_command(u, HCI_RESET, NULL, 0, resp, sizeof(resp), 2000) < 0)
         goto fail;
-    if (download_firmware(u, firmware) < 0)
+    if (stat(firmware, &st) == 0 && S_ISDIR(st.st_mode)) {
+        if (resolve_fw_from_chip(u, firmware, resolved_fw, sizeof(resolved_fw)) < 0)
+            goto fail;
+        fw_path = resolved_fw;
+    }
+    if (download_firmware(u, fw_path) < 0)
         goto fail;
 
     rc = hci_command(u, HCI_READ_LOCAL_NAME, NULL, 0, resp, sizeof(resp), 2000);
@@ -360,6 +471,15 @@ void fm_uart_close(struct fm_uart *u)
     if (u->fd >= 0)
         close(u->fd);
     uart_power_off(u);
+    free(u);
+}
+
+void fm_uart_release(struct fm_uart *u)
+{
+    if (!u)
+        return;
+    if (u->fd >= 0)
+        close(u->fd);
     free(u);
 }
 

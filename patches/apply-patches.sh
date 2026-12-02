@@ -33,4 +33,5 @@ apply_patch() {
 echo "=== Checking universal7870 device tree patches ==="
 apply_patch "system/bt" "${PATCHES_DIR}/0002-system-bt-dynamic-sco-wbs-nbs.patch"
 apply_patch "packages/apps/AudioFX" "${PATCHES_DIR}/0003-packages-apps-AudioFX-disable-speaker-by-default.patch"
+apply_patch "hardware/interfaces/bluetooth" "${PATCHES_DIR}/0004-hardware-interfaces-bluetooth-fm-hci-passthrough.patch"
 echo "=================================================="

@@ -9,12 +9,9 @@ cc_binary {
 
     srcs: [
         "fmd.c",
+        "fm_bt_proxy.c",
         "fm_proto.c",
         "fm_uart.c",
-    ],
-
-    shared_libs: [
-        "libcutils",
     ],
 
     cflags: [
