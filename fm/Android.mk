@@ -17,9 +17,10 @@ LOCAL_SRC_FILES := \
     ../../../../packages/apps/FMRadio/jni/fmr/libfm_jni.cpp
 
 LOCAL_C_INCLUDES := \
-    $(JNI_H_INCLUDE) \
     packages/apps/FMRadio/jni/fmr \
     frameworks/base/include/media
+
+LOCAL_HEADER_LIBRARIES := jni_headers
 
 LOCAL_SHARED_LIBRARIES := \
     libcutils \
@@ -39,8 +40,9 @@ include $(CLEAR_VARS)
 LOCAL_SRC_FILES := fm_cust.cpp
 
 LOCAL_C_INCLUDES := \
-    $(JNI_H_INCLUDE) \
     packages/apps/FMRadio/jni/fmr
+
+LOCAL_HEADER_LIBRARIES := jni_headers
 
 LOCAL_SHARED_LIBRARIES := \
     liblog
