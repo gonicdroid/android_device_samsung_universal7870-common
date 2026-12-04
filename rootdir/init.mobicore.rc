@@ -3,6 +3,9 @@ on post-fs
 
 on late-fs
 
+on post-fs-data
+    mkdir /data/vendor/mcRegistry 0775 system system
+
 on nonencrypted
     mkdir /data/vendor/mcRegistry 0775 system system
 
