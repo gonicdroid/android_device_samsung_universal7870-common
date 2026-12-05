@@ -54,15 +54,12 @@ LOCAL_SHARED_LIBRARIES := \
         liblog
 
 LOCAL_MODULE := libbt-vendor
+LOCAL_LICENSE_KINDS := SPDX-license-identifier-Apache-2.0
+LOCAL_LICENSE_CONDITIONS := notice
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := SHARED_LIBRARIES
 LOCAL_MODULE_OWNER := broadcom
 LOCAL_PROPRIETARY_MODULE := true
-
-ifeq ($(BOARD_HAVE_SAMSUNG_BLUETOOTH),true)
-    LOCAL_CFLAGS += -DSAMSUNG_BLUETOOTH
-    LOCAL_C_INCLUDES += hardware/samsung/macloader/include
-endif
 
 include $(LOCAL_PATH)/vnd_buildcfg.mk
 
