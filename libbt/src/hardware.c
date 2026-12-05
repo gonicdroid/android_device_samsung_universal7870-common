@@ -49,9 +49,6 @@
 #include "userial.h"
 #include "userial_vendor.h"
 #include "upio.h"
-#ifdef SAMSUNG_BLUETOOTH
-#include <samsung_macloader.h>
-#endif
 
 /******************************************************************************
 **  Constants & Macros
@@ -258,7 +255,7 @@ static uint8_t bt_sco_i2spcm_param[SCO_I2SPCM_PARAM_SIZE] =
 static const fw_settlement_entry_t fw_settlement_table[] = {
     {"BCM43241", 200},
     {"BCM43341", 100},
-    {(const char *) NULL, 100}  // Giving the generic fw settlement delay setting.
+    {(const char *) NULL, 300}  // Giving the generic fw settlement delay setting.
 };
 
 
@@ -452,54 +449,6 @@ static int hw_strncmp (const char *p_str1, const char *p_str2, const int len)
     return 0;
 }
 
-#ifdef SAMSUNG_BLUETOOTH
-/*******************************************************************************
-**
-** Function         hw_samsung_bluetooth_type
-**
-** Description      Returns the type of bluetooth chip present in samsung
-**                  device.
-**
-** Returns          Returns char* (bluetooth type)
-**
-*******************************************************************************/
-static const char *hw_samsung_bluetooth_type()
-{
-    char buf[10];
-    int fd;
-    ssize_t nread;
-
-    fd = open(CID_PATH, O_RDONLY);
-    if (fd < 0) {
-        ALOGE("Couldn't open file %s for reading", CID_PATH);
-        return NULL;
-    }
-
-    nread = read(fd, buf, sizeof(buf));
-    close(fd);
-    if (nread <= 0) {
-        return NULL;
-    }
-
-    if (strncmp(buf, "murata", 6) == 0)
-        return "murata";
-
-    if (strncmp(buf, "semco3rd", 8) == 0)
-        return "semco3rd";
-
-    if (strncmp(buf, "semcosh", 7) == 0)
-        return "semcosh";
-
-    if (strncmp(buf, "semco", 5) == 0)
-        return "semco";
-
-    if (strncmp(buf, "wisol", 5) == 0)
-        return "wisol";
-
-    return NULL;
-}
-#endif
-
 /*******************************************************************************
 **
 ** Function         hw_config_findpatch
@@ -546,28 +495,9 @@ static uint8_t hw_config_findpatch(char *p_chip_id_str)
         while ((dp = readdir(dirp)) != NULL)
         {
             /* Check if filename starts with chip-id name */
-            int cmp;
-
-            cmp = hw_strncmp(dp->d_name, p_chip_id_str, strlen(p_chip_id_str));
-            if (cmp == 0)
+            if ((hw_strncmp(dp->d_name, p_chip_id_str, strlen(p_chip_id_str)) \
+                ) == 0)
             {
-#ifdef SAMSUNG_BLUETOOTH
-                const char *type = hw_samsung_bluetooth_type();
-
-                if (type != NULL) {
-                    const char *needle;
-
-                    BTHWDBG("Looking for Samsung %s patchfile flavour in %s",
-                            type,
-                            dp->d_name);
-
-                    needle = strstr(dp->d_name, type);
-                    if (needle == NULL) {
-                        continue;
-                    }
-                }
-#endif
-
                 /* Check if it has .hcd extenstion */
                 filenamelen = strlen(dp->d_name);
                 if ((filenamelen >= FW_PATCHFILE_EXTENSION_LEN) &&
@@ -870,6 +800,12 @@ void hw_config_cback(void *p_mem)
                     strncpy(hw_cfg_cb.local_chip_name, p_name, \
                             LOCAL_NAME_BUFFER_LEN-1);
                 }
+                else if ((p_name = strstr(p_tmp, "SYN")) != NULL)
+                {
+                    strncpy(hw_cfg_cb.local_chip_name, p_name, \
+                            LOCAL_NAME_BUFFER_LEN-1);
+                }
+
 #ifdef USE_BLUETOOTH_BCM4343
                 else if ((p_name = strstr(p_tmp, "4343")) != NULL)
                 {
@@ -967,16 +903,7 @@ void hw_config_cback(void *p_mem)
                 axi_bridge_lock(0);
 #endif
 
-                /* Normally the firmware patch configuration file
-                 * sets the new starting baud rate at 115200.
-                 * So, we need update host's baud rate accordingly.
-                 */
-                ALOGI("bt vendor lib: set UART baud 115200");
-                userial_vendor_set_baud(USERIAL_BAUD_115200);
-
-                /* Next, we would like to boost baud rate up again
-                 * to desired working speed.
-                 */
+                /* Boost baud rate up to desired working speed. */
                 hw_cfg_cb.f_set_baud_2 = TRUE;
 
                 /* Check if we need to pause a few hundred milliseconds
@@ -985,6 +912,15 @@ void hw_config_cback(void *p_mem)
                 delay = look_up_fw_settlement_delay();
                 ALOGI("Setting fw settlement delay to %d ", delay);
                 ms_delay(delay);
+
+                /* Normally the firmware patch configuration file
+                 * sets the new starting baud rate at 115200.
+                 * So, we need update host's baud rate accordingly.
+                 * We set it after fw settlement in case some platform UART
+                 * would get stuck if changing baudrate while module RTS is high.
+                 */
+                ALOGI("bt vendor lib: set UART baud 115200");
+                userial_vendor_set_baud(USERIAL_BAUD_115200);
 
                 p_buf->len = HCI_CMD_PREAMBLE_SIZE;
                 UINT16_TO_STREAM(p, HCI_RESET);
@@ -1548,6 +1484,8 @@ uint32_t hw_lpm_get_idle_timeout(void)
         timeout_ms *= 25; // 12.5 or 25 ?
     else if (strstr(hw_cfg_cb.local_chip_name, "BCM4358") != NULL)
         timeout_ms *= 50;
+    else if (strstr(hw_cfg_cb.local_chip_name, "BCM43013") != NULL)
+        timeout_ms *= 1;
     else
         timeout_ms *= 300;
 

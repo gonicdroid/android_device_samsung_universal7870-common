@@ -124,7 +124,7 @@ static int is_emulator_context(void)
 {
     char value[PROPERTY_VALUE_MAX];
 
-    property_get("ro.kernel.qemu", value, "0");
+    property_get("ro.boot.qemu", value, "0");
     UPIODBG("is_emulator_context : %s", value);
     if (strcmp(value, "1") == 0) {
         return 1;
@@ -502,7 +502,7 @@ void upio_set(uint8_t pio, uint8_t action, uint8_t polarity)
                 ALOGE("upio_set : write(%s) failed: %s (%d)",
                         VENDOR_BTWRITE_PROC_NODE, strerror(errno),errno);
             }
-#if !defined(__aarch64__) && (PROC_BTWRITE_TIMER_TIMEOUT_MS != 0)
+#if (PROC_BTWRITE_TIMER_TIMEOUT_MS != 0)
             else
             {
                 /* arm user space timer based on action */
