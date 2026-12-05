@@ -27,3 +27,6 @@ ro.product_ship            u:object_r:secril_config_prop:s0
 
 # sswap
 persist.sys.swapoff     u:object_r:sswap_prop:s0
+
+# Power HAL
+vendor.powerhal.        u:object_r:vendor_powerhal_prop:s0
