@@ -40,7 +40,6 @@ WIFI_DRIVER_NVRAM_PATH           := "/vendor/etc/wifi/nvram.txt"
 WIFI_DRIVER_FW_PATH_STA          := "/vendor/etc/wifi/bcmdhd_sta.bin"
 WIFI_DRIVER_FW_PATH_AP           := "/vendor/etc/wifi/bcmdhd_apsta.bin"
 WIFI_BAND                        := 802_11_ABG
-WPA_SUPPLICANT_USE_HIDL          := true
 BOARD_HAVE_SAMSUNG_WIFI          := true
 WIFI_AVOID_IFACE_RESET_MAC_CHANGE := true
 
