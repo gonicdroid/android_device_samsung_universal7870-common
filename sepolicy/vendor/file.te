@@ -52,7 +52,7 @@ type sysfs_usb_supply, sysfs_type, fs_type, mlstrustedobject;
 type sysfs_mmc, sysfs_type, fs_type, mlstrustedobject;
 type sysfs_graphics, sysfs_type, fs_type, mlstrustedobject;
 typeattribute sysfs_ion mlstrustedobject;
-typeattribute sysfs_block mlstrustedobject;
+type sysfs_block, fs_type, sysfs_type, sysfs_block_type, mlstrustedobject;
 type sysfs_jack, sysfs_type, fs_type, mlstrustedobject;
 type sysfs_v4l, sysfs_type, fs_type, mlstrustedobject;
 type sysfs_sswap, sysfs_type, fs_type, mlstrustedobject;

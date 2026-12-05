@@ -21,3 +21,6 @@ allow hal_power_default sysfs_graphics:file rw_file_perms;
 
 # Vendor binder
 vndbinder_use(hal_power_default)
+
+# Power HAL properties
+set_prop(hal_power_default, vendor_powerhal_prop)
