@@ -32,6 +32,9 @@ exynos.ril.                u:object_r:secril_config_prop:s0
 # sswap
 persist.sys.swapoff     u:object_r:sswap_prop:s0
 
+# Power HAL
+vendor.powerhal.        u:object_r:vendor_powerhal_prop:s0
+
 # graphics / wfd
 ro.exynos.vendor.wfdsupport u:object_r:vendor_default_prop:s0
 ro.hdcp2.rx                 u:object_r:vendor_default_prop:s0
