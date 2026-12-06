@@ -824,9 +824,38 @@ void hw_config_cback(void *p_mem)
 
                 hw_cfg_cb.local_chip_name[LOCAL_NAME_BUFFER_LEN-1] = 0;
 
-                BTHWDBG("Chipset %s", hw_cfg_cb.local_chip_name);
+                ALOGI("Chipset %s", hw_cfg_cb.local_chip_name);
 
-                if ((status = hw_config_findpatch(p_name)) == TRUE)
+                status = hw_config_findpatch(p_name);
+#ifdef USE_BLUETOOTH_BCM4343
+                if (status == FALSE && strstr(hw_cfg_cb.local_chip_name, "4343") != NULL)
+                {
+                    const char *fallback_prefix = NULL;
+
+                    if (strstr(hw_cfg_cb.local_chip_name, "A1") != NULL)
+                        fallback_prefix = "BCM43438";
+                    else if (strstr(hw_cfg_cb.local_chip_name, "A0") != NULL)
+                        fallback_prefix = "BCM4343A0";
+
+                    if (fallback_prefix != NULL)
+                    {
+                        ALOGI("Exact match failed for %s, retrying with %s prefix",
+                              hw_cfg_cb.local_chip_name, fallback_prefix);
+                        p_name = p_tmp;
+                        strcpy(p_name, fallback_prefix);
+                        status = hw_config_findpatch(p_name);
+                    }
+                    if (status == FALSE)
+                    {
+                        ALOGI("Exact match failed for %s, retrying with BCM4343 family prefix",
+                              hw_cfg_cb.local_chip_name);
+                        p_name = p_tmp;
+                        strcpy(p_name, "BCM4343");
+                        status = hw_config_findpatch(p_name);
+                    }
+                }
+#endif
+                if (status == TRUE)
                 {
                     if ((hw_cfg_cb.fw_fd = open(p_name, O_RDONLY)) == -1)
                     {
@@ -903,7 +932,16 @@ void hw_config_cback(void *p_mem)
                 axi_bridge_lock(0);
 #endif
 
-                /* Boost baud rate up to desired working speed. */
+                /* Normally the firmware patch configuration file
+                 * sets the new starting baud rate at 115200.
+                 * So, we need update host's baud rate accordingly.
+                 */
+                ALOGI("bt vendor lib: set UART baud 115200");
+                userial_vendor_set_baud(USERIAL_BAUD_115200);
+
+                /* Next, we would like to boost baud rate up again
+                 * to desired working speed.
+                 */
                 hw_cfg_cb.f_set_baud_2 = TRUE;
 
                 /* Check if we need to pause a few hundred milliseconds
@@ -912,15 +950,6 @@ void hw_config_cback(void *p_mem)
                 delay = look_up_fw_settlement_delay();
                 ALOGI("Setting fw settlement delay to %d ", delay);
                 ms_delay(delay);
-
-                /* Normally the firmware patch configuration file
-                 * sets the new starting baud rate at 115200.
-                 * So, we need update host's baud rate accordingly.
-                 * We set it after fw settlement in case some platform UART
-                 * would get stuck if changing baudrate while module RTS is high.
-                 */
-                ALOGI("bt vendor lib: set UART baud 115200");
-                userial_vendor_set_baud(USERIAL_BAUD_115200);
 
                 p_buf->len = HCI_CMD_PREAMBLE_SIZE;
                 UINT16_TO_STREAM(p, HCI_RESET);
