@@ -153,26 +153,36 @@ void vendor_load_properties()
         set_variant_props("SM-G610F", "on7xelte", "on7xeltedd",
                           "on7xeltedd-user 8.1.0 M1AJQ G610FDDU1CTG2 release-keys",
                           "samsung/on7xeltedd/on7xelte:8.1.0/M1AJQ/G610FDDU1CTG2:user/release-keys");
+        property_override("ro.boot.camera.front_flash", "false", true);
+        property_override("ro.boot.led_notification", "true", true);
     } else if (bootloader.find("G610K") == 0) {
         /* SM-G610K */
         set_variant_props("SM-G610K", "on7xeltektt", "on7xeltektt",
                           "on7xeltektt-user 8.1.0 M1AJQ G610KKKU2CTI1 release-keys",
                           "samsung/on7xeltektt/on7xeltektt:8.1.0/M1AJQ/G610KKKU2CTI1:user/release-keys");
+        property_override("ro.boot.camera.front_flash", "false", true);
+        property_override("ro.boot.led_notification", "true", true);
     } else if (bootloader.find("G610L") == 0) {
         /* SM-G610L */
         set_variant_props("SM-G610L", "on7xeltelgt", "on7xeltelgt",
                           "on7xeltelgt-user 8.1.0 M1AJQ G610LKLU2CTI1 release-keys",
                           "samsung/on7xeltelgt/on7xeltelgt:8.1.0/M1AJQ/G610LKLU2CTI1:user/release-keys");
+        property_override("ro.boot.camera.front_flash", "false", true);
+        property_override("ro.boot.led_notification", "true", true);
     } else if (bootloader.find("G610S") == 0) {
         /* SM-G610S */
         set_variant_props("SM-G610S", "on7xelteskt", "on7xelteskt",
                           "on7xelteskt-user 8.1.0 M1AJQ G610SKSU2CTI1 release-keys",
                           "samsung/on7xelteskt/on7xelteskt:8.1.0/M1AJQ/G610SKSU2CTI1:user/release-keys");
+        property_override("ro.boot.camera.front_flash", "false", true);
+        property_override("ro.boot.led_notification", "true", true);
     } else if (bootloader.find("G610Y") == 0) {
         /* SM-G610Y */
         set_variant_props("SM-G610Y", "on7xelte", "on7xeltezt",
                           "on7xeltezt-user 7.0 NRD90M G610YZTU2BRK1 release-keys",
                           "samsung/on7xeltezt/on7xelte:7.0/NRD90M/G610YZTU2BRK1:user/release-keys");
+        property_override("ro.boot.camera.front_flash", "false", true);
+        property_override("ro.boot.led_notification", "true", true);
     } else {
         /* J710F if not found */
         set_variant_props("SM-J710F", "j7xelte", "j7xeltexx",
