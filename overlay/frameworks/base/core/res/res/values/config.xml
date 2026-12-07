@@ -107,6 +107,10 @@
         <item>353.0</item>
     </array>
 
+    <!-- Fast and slow brightness ramp rates (in 0-255 units per second) -->
+    <integer name="config_brightness_ramp_rate_fast">60</integer>
+    <integer name="config_brightness_ramp_rate_slow">20</integer>
+
     <!-- ComponentName of a dream to show whenever the system would otherwise have
          gone to sleep.  When the PowerManager is asked to go to sleep, it will instead
          try to start this dream if possible.  The dream should typically call startDozing()
