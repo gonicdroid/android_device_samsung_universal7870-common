@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">SamsungTorch</string>
+    <string name="front_torch_tile_label">Front flashlight</string>
+    <string name="torch_brightness_tile_label">Flashlight brightness</string>
+    <string name="tile_subtitle_on_level">On · Level %1$d/%2$d</string>
+    <string name="tile_subtitle_off_level">Off · Level %1$d/%2$d</string>
+    <string name="tile_subtitle_level_only">Level %1$d/%2$d</string>
+    <string name="tile_subtitle_camera_in_use">Camera in use</string>
+    <string name="torch_dialog_title">Flashlight control</string>
+    <string name="rear_brightness_label">Rear flashlight brightness (Level %1$d/%2$d)</string>
+    <string name="front_torch_switch_label">Front flashlight</string>
+    <string name="front_brightness_label">Front flashlight brightness (Level %1$d/%2$d)</string>
+</resources>

@@ -1,3 +1,5 @@
+allow system_app sysfs_camera:dir search;
+allow system_app sysfs_camera:file rw_file_perms;
 allow system_app sysfs_mdnie:{ file lnk_file } rw_file_perms;
 allow system_app sysfs_mdnie:dir search;
 allow system_app sysfs_graphics:dir search;

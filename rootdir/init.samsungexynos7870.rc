@@ -298,8 +298,12 @@ on fs
     chown system radio /sys/class/camera/rear/rear_sensorid
     chmod 0660 /sys/class/camera/flash/rear_flash
     chmod 0660 /sys/class/camera/flash/front_flash
+    chmod 0660 /sys/class/camera/flash/rear_torch_level
+    chmod 0660 /sys/class/camera/flash/front_torch_level
     chown system radio /sys/class/camera/flash/front_flash
     chown system radio /sys/class/camera/flash/rear_flash
+    chown system radio /sys/class/camera/flash/rear_torch_level
+    chown system radio /sys/class/camera/flash/front_torch_level
     chmod 0660 /sys/class/camera/flash/rear_torch_flash
     chmod 0660 /sys/class/camera/flash/front_torch_flash
     chown cameraserver system /sys/class/camera/flash/rear_torch_flash

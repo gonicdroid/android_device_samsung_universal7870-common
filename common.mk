@@ -179,9 +179,10 @@ PRODUCT_PACKAGES += \
     android.hardware.sensors@1.0-service \
     libsensorndkbridge
 
-# Doze
+# Doze & Torch
 PRODUCT_PACKAGES += \
-    SamsungDoze
+    SamsungDoze \
+    SamsungTorch
 
 # USB HAL
 PRODUCT_PACKAGES += \
