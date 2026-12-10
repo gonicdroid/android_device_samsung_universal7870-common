@@ -1,0 +1,745 @@
+  <apn carrier="Tele2 IMS [SEC-IMS-20402-1]" mcc="204" mnc="02" apn="IMS" type="ims" protocol="IPV6" roaming_protocol="IPV6" mvno_type="spn" mvno_match_data="Tele2 NL" />
+  <apn carrier="IMS [SEC-IMS-20404-2]" mcc="204" mnc="04" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IP" authtype="0" />
+  <apn carrier="VZW Roaming IMS [SEC-IMS-20404-3]" mcc="204" mnc="04" apn="IMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV6" mvno_type="gid" mvno_match_data="BAE0000000000000" modem_cognitive="true" profile_id="2" max_conns="20" max_conns_time="300" />
+  <apn carrier="Roaming IMS [SEC-IMS-20404-4]" mcc="204" mnc="04" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="BA01270000000000" />
+  <apn carrier="Xfinity Mobile Roaming IMS [SEC-IMS-20404-5]" mcc="204" mnc="04" apn="IMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV6" mvno_type="gid" mvno_match_data="BA01450000000000" />
+  <apn carrier="INTL CSpire IMS [SEC-IMS-20404-6]" mcc="204" mnc="04" apn="ims.cs4glte.com" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user="Uniroam@inet.cs.com" password="cs3g" mvno_type="spn" mvno_match_data="C Spire" />
+  <apn carrier="Avantel LTE HD [SEC-IMS-20404-7]" mcc="204" mnc="04" apn="ims.avt.com" type="ims,xcap" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="KPN IMS [SEC-IMS-20408-8]" mcc="204" mnc="08" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-20416-9]" mcc="204" mnc="16" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" />
+  <apn carrier="IMS [SEC-IMS-20420-10]" mcc="204" mnc="20" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" />
+  <apn carrier="Proximus IMS [SEC-IMS-20601-11]" mcc="206" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IP" bearer_bitmask="14" />
+  <apn carrier="Comcast CDMA [SEC-IMS-20404-12]" mcc="204" mnc="04" apn="cdma" type="default,dun,supl,cbs,mms,fota,ims,ia,bip" protocol="IPV4V6" roaming_protocol="IPV4" bearer_bitmask="2296" mvno_type="gid" mvno_match_data="BA01450000000000" />
+  <apn carrier="Telenet IMS [SEC-IMS-20605-13]" mcc="206" mnc="05" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" />
+  <apn carrier="Orange B IMS [SEC-IMS-20610-14]" mcc="206" mnc="10" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="spn" mvno_match_data="Orange B" />
+  <apn carrier="Orange F IMS [SEC-IMS-20801-15]" mcc="208" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" />
+  <apn carrier="SFR IMS [SEC-IMS-20809-16]" mcc="208" mnc="09" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="spn" mvno_match_data="F SFR" />
+  <apn carrier="IMS [SEC-IMS-20809-17]" mcc="208" mnc="09" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" user_editable="0" />
+  <apn carrier="SFR IMS [SEC-IMS-20810-18]" mcc="208" mnc="10" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="SFR IMS [SEC-IMS-20811-19]" mcc="208" mnc="11" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="spn" mvno_match_data="F SFR" user_visible="false" />
+  <apn carrier="Free [SEC-IMS-20815-20]" mcc="208" mnc="15" apn="free" type="default,ims,supl,email,dun" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" />
+  <apn carrier="Bouygues IMS [SEC-IMS-20820-21]" mcc="208" mnc="20" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" />
+  <apn carrier="Orange IMS [SEC-IMS-21403-22]" mcc="214" mnc="03" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" mvno_type="spn" mvno_match_data="Orange" user_visible="false" />
+  <apn carrier="Movistar IMS [SEC-IMS-21407-23]" mcc="214" mnc="07" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4" />
+  <apn carrier="T-2 Internet [SEC-IMS-21407-24]" mcc="214" mnc="07" apn="internet.t-2.net" type="default,ims,mms,supl" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="imsi" mvno_match_data="2140759577xxxxx" />
+  <apn carrier="T-2 [SEC-IMS-21407-25]" mcc="214" mnc="07" apn="internet.t-2.net" type="default,ims,mms,supl" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="imsi" mvno_match_data="2140796692xxxxx" />
+  <apn carrier="IMS [SEC-IMS-21601-26]" mcc="216" mnc="01" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" user_visible="false" />
+  <apn carrier="Digi IMS [SEC-IMS-21603-27]" mcc="216" mnc="03" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" user_visible="false" />
+  <apn carrier="Telekom HU IMS [SEC-IMS-21630-28]" mcc="216" mnc="30" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" mvno_type="spn" mvno_match_data="Telekom HU" user_visible="false" />
+  <apn carrier="Telekom HU IMS [SEC-IMS-21630-29]" mcc="216" mnc="30" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" mvno_type="spn" mvno_match_data="Telekom H" user_visible="false" />
+  <apn carrier="Telekom HU IMS [SEC-IMS-21630-30]" mcc="216" mnc="30" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IP" authtype="0" user_visible="false" />
+  <apn carrier="Telekom IMS [SEC-IMS-21901-31]" mcc="219" mnc="01" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IP" authtype="0" user_visible="false" />
+  <apn carrier="ims [SEC-IMS-21910-32]" mcc="219" mnc="10" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" user_editable="0" />
+  <apn carrier="Verizon CDMA [SEC-IMS-20404-33]" mcc="204" mnc="04" apn="cdma" type="default,dun,supl,cbs,mms,fota,ims,ia,bip" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="4|5|6|7|8|12" mvno_type="gid" mvno_match_data="BAE0000000000000" />
+  <apn carrier="Flanker IMS [SEC-IMS-20404-34]" mcc="204" mnc="04" apn="VSBLIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV6" mvno_type="gid" mvno_match_data="BAE1000000000000" />
+  <apn carrier="Charter IMS [SEC-IMS-20404-35]" mcc="204" mnc="04" apn="IMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV6" authtype="0" mvno_type="gid" mvno_match_data="BA01490000000000" modem_cognitive="true" profile_id="2" max_conns="20" max_conns_time="300" />
+  <apn carrier="Charter CDMA [SEC-IMS-20404-36]" mcc="204" mnc="04" apn="cdma" type="default,dun,supl,cbs,mms,fota,ims,ia,bip" protocol="IPV4V6" roaming_protocol="IPV4" bearer_bitmask="4|5|6|7|8|12" mvno_type="gid" mvno_match_data="BA01490000000000" />
+  <apn carrier="USC CDMA [SEC-IMS-20404-37]" mcc="204" mnc="04" apn="cdma" type="default,dun,hipri,cbs,mms,fota,ims,bip" protocol="IPV4" roaming_protocol="IPV4" bearer_bitmask="4|5|6|7|8|12" />
+  <apn carrier="IMS [SEC-IMS-22201-38]" mcc="222" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-22201-39]" mcc="222" mnc="01" apn="ims" type="ims" protocol="IP" roaming_protocol="IP" mvno_type="spn" mvno_match_data="NOVA" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-22288-40]" mcc="222" mnc="88" apn="ims" type="ims" protocol="IP" roaming_protocol="IP" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-22601-41]" mcc="226" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="IMS [SEC-IMS-22605-42]" mcc="226" mnc="05" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="Orange Voce [SEC-IMS-22610-43]" mcc="226" mnc="10" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" authtype="0" mvno_type="spn" mvno_match_data="RO Orange" />
+  <apn carrier="Swisscom IMS [SEC-IMS-22801-44]" mcc="228" mnc="01" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" authtype="1" user_visible="false" />
+  <apn carrier="Sunrise IMS [SEC-IMS-22802-45]" mcc="228" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="Salt IMS [SEC-IMS-22803-46]" mcc="228" mnc="03" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" user_visible="false" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-23001-47]" mcc="230" mnc="01" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" mvno_type="spn" mvno_match_data="T-Mobile CZ" />
+  <apn carrier="O2 VoLTE Hlas [SEC-IMS-23002-48]" mcc="230" mnc="02" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" authtype="1" bearer_bitmask="14" />
+  <apn carrier="IMS [SEC-IMS-23003-49]" mcc="230" mnc="03" apn="ims" type="ims" protocol="IPV4" roaming_protocol="IPV4" authtype="0" />
+  <apn carrier="IMS [SEC-IMS-23101-50]" mcc="231" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="spn" mvno_match_data="Orange" />
+  <apn carrier="Telekom IMS [SEC-IMS-23102-51]" mcc="231" mnc="02" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="spn" mvno_match_data="Telekom SK" />
+  <apn carrier="Telekom IMS [SEC-IMS-23102-52]" mcc="231" mnc="02" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="spn" mvno_match_data="Juro.sk" />
+  <apn carrier="IMS [SEC-IMS-23103-53]" mcc="231" mnc="03" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" mvno_type="spn" mvno_match_data="4KA SK" />
+  <apn carrier="Telekom IMS [SEC-IMS-23104-54]" mcc="231" mnc="04" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="IMS [SEC-IMS-23105-55]" mcc="231" mnc="05" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="IMS [SEC-IMS-23201-56]" mcc="232" mnc="01" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IP" authtype="0" />
+  <apn carrier="IMS [SEC-IMS-23203-57]" mcc="232" mnc="03" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-23207-58]" mcc="232" mnc="07" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="IMS [SEC-IMS-23410-59]" mcc="234" mnc="10" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-23415-60]" mcc="234" mnc="15" apn="ims" type="ims" protocol="IPV4" roaming_protocol="IPV4" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-23420-61]" mcc="234" mnc="20" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="ims [SEC-IMS-23430-62]" mcc="234" mnc="30" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" user_visible="false" />
+  <apn carrier="ims [SEC-IMS-23430-63]" mcc="234" mnc="30" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" mvno_type="gid" mvno_match_data="EE" />
+  <apn carrier="ims [SEC-IMS-23431-64]" mcc="234" mnc="31" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" user_visible="false" />
+  <apn carrier="ims [SEC-IMS-23432-65]" mcc="234" mnc="32" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" user_visible="false" />
+  <apn carrier="ims [SEC-IMS-23433-66]" mcc="234" mnc="33" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" authtype="1" user_visible="false" />
+  <apn carrier="ims [SEC-IMS-23471-67]" mcc="234" mnc="71" apn="ims" type="ims,xcap" protocol="IPV6" roaming_protocol="IPV6" />
+  <apn carrier="ims [SEC-IMS-23486-68]" mcc="234" mnc="86" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" authtype="1" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-23594-69]" mcc="235" mnc="94" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-23801-70]" mcc="238" mnc="01" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" user_visible="false" />
+  <apn carrier="ims [SEC-IMS-23802-71]" mcc="238" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="ims [SEC-IMS-23806-72]" mcc="238" mnc="06" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-23810-73]" mcc="238" mnc="10" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" user_visible="false" />
+  <apn carrier="ims [SEC-IMS-23877-74]" mcc="238" mnc="77" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="Telia SE IMS [SEC-IMS-24001-75]" mcc="240" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="Halebop IMS [SEC-IMS-24001-76]" mcc="240" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" mvno_type="imsi" mvno_match_data="240017xxxxxxxxx" />
+  <apn carrier="ims [SEC-IMS-24002-77]" mcc="240" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="Tele2 IMS [SEC-IMS-24007-78]" mcc="240" mnc="07" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-24007-79]" mcc="240" mnc="07" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="gid" mvno_match_data="0C" />
+  <apn carrier="Tele2 IMS [SEC-IMS-24007-80]" mcc="240" mnc="07" apn="IMS" type="ims" protocol="IPV6" roaming_protocol="IPV6" mvno_type="spn" mvno_match_data="Tele2 NL" />
+  <apn carrier="SberMobile IMS [SEC-IMS-24007-81]" mcc="240" mnc="07" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="gid" mvno_match_data="FA3207FFFFFFFFFFFFFF" />
+  <apn carrier="Telenor IMS [SEC-IMS-24008-82]" mcc="240" mnc="08" apn="IMS" type="ims" protocol="IPV6" roaming_protocol="IPV6" authtype="0" user_visible="false" />
+  <apn carrier="Telenor IMS [SEC-IMS-24201-83]" mcc="242" mnc="01" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-24202-84]" mcc="242" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-24205-85]" mcc="242" mnc="05" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-24206-86]" mcc="242" mnc="06" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" />
+  <apn carrier="IMS [SEC-IMS-24403-87]" mcc="244" mnc="03" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" user_visible="false" />
+  <apn carrier="Elisa IMS [SEC-IMS-24405-88]" mcc="244" mnc="05" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-24412-89]" mcc="244" mnc="12" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-24413-90]" mcc="244" mnc="13" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" user_visible="false" />
+  <apn carrier="Telia FI IMS [SEC-IMS-24491-91]" mcc="244" mnc="91" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="IMS [SEC-IMS-24601-92]" mcc="246" mnc="01" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" user_visible="false" />
+  <apn carrier="VZW Test IMS [SEC-IMS-246081-93]" mcc="246" mnc="081" apn="IMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV6" bearer_bitmask="1|2|3|9|10|11|13|14|15|18" modem_cognitive="true" profile_id="2" max_conns="20" max_conns_time="300" />
+  <apn carrier="VZW Test IMS [SEC-IMS-24681-94]" mcc="246" mnc="81" apn="IMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV6" bearer_bitmask="1|2|3|9|10|11|13|14|15|18" modem_cognitive="true" profile_id="2" max_conns="20" max_conns_time="300" />
+  <apn carrier="EMT IMS [SEC-IMS-24801-95]" mcc="248" mnc="01" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" authtype="1" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-24802-96]" mcc="248" mnc="02" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" />
+  <apn carrier="Megafon IMS [SEC-IMS-25002-97]" mcc="250" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="TELE2 IMS [SEC-IMS-25020-98]" mcc="250" mnc="20" apn="ims.tele2.ru" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="Beeline IMS [SEC-IMS-25099-99]" mcc="250" mnc="99" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="Vodafone Internet [SEC-IMS-25501-100]" mcc="255" mnc="01" apn="internet" type="default,ims,supl,email" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" />
+  <apn carrier="MTS IMS [SEC-IMS-25001-101]" mcc="250" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="Lifecell Internet [SEC-IMS-25506-102]" mcc="255" mnc="06" apn="internet" type="default,ims,supl,email" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" />
+  <apn carrier="3Mob Internet [SEC-IMS-25507-103]" mcc="255" mnc="07" apn="3g.utel.ua" type="default,ims,supl,email,mms" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" />
+  <apn carrier="IMS [SEC-IMS-26001-104]" mcc="260" mnc="01" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mtu="1300" user_visible="false" />
+  <apn carrier="T-Mobile.pl IMS [SEC-IMS-26002-105]" mcc="260" mnc="02" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="Orange IMS [SEC-IMS-26003-106]" mcc="260" mnc="03" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" mvno_type="spn" mvno_match_data="Orange" />
+  <apn carrier="Orange IMS [SEC-IMS-26003-107]" mcc="260" mnc="03" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" mvno_type="spn" mvno_match_data="nju" />
+  <apn carrier="PLAY IMS [SEC-IMS-26006-108]" mcc="260" mnc="06" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" />
+  <apn carrier="PLAY IMS [SEC-IMS-26098-109]" mcc="260" mnc="98" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" />
+  <apn carrier="Telekom IMS [SEC-IMS-26201-110]" mcc="262" mnc="01" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" mvno_type="gid" mvno_match_data="1" />
+  <apn carrier="Telekom IMS [SEC-IMS-26201-111]" mcc="262" mnc="01" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" mvno_type="gid" mvno_match_data="2" />
+  <apn carrier="Telekom IMS [SEC-IMS-26201-112]" mcc="262" mnc="01" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" mvno_type="gid" mvno_match_data="3" />
+  <apn carrier="Telekom IMS [SEC-IMS-26201-113]" mcc="262" mnc="01" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" mvno_type="gid" mvno_match_data="4" user_visible="false" />
+  <apn carrier="Telekom IMS [SEC-IMS-26201-114]" mcc="262" mnc="01" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" mvno_type="gid" mvno_match_data="153" />
+  <apn carrier="Telekom IMS [SEC-IMS-26201-115]" mcc="262" mnc="01" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" mvno_type="gid" mvno_match_data="75" />
+  <apn carrier="Telekom IMS [SEC-IMS-26201-116]" mcc="262" mnc="01" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" mvno_type="spn" mvno_match_data="Telekom.de" user_visible="false" />
+  <apn carrier="Telekom IMS [SEC-IMS-26201-117]" mcc="262" mnc="01" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" mvno_type="spn" mvno_match_data="T-Mobile D" user_visible="false" />
+  <apn carrier="Telekom IMS [SEC-IMS-26201-118]" mcc="262" mnc="01" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" mvno_type="spn" mvno_match_data="Business" user_visible="false" />
+  <apn carrier="Telekom IMS [SEC-IMS-26201-119]" mcc="262" mnc="01" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" mvno_type="spn" mvno_match_data="Privat" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-26202-120]" mcc="262" mnc="02" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" />
+  <apn carrier="o2 IMS [SEC-IMS-26207-121]" mcc="262" mnc="07" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" />
+  <apn carrier="LTE - Test IMS [SEC-IMS-262800-122]" mcc="262" mnc="800" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="Vodafone IMS [SEC-IMS-26801-123]" mcc="268" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" user_visible="false" />
+  <apn carrier="Vodafone IMS [SEC-IMS-26889-124]" mcc="268" mnc="89" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" user_visible="false" />
+  <apn carrier="POST IMS [SEC-IMS-27001-125]" mcc="270" mnc="01" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" />
+  <apn carrier="Tango IMS [SEC-IMS-27077-126]" mcc="270" mnc="77" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="ims [SEC-IMS-27201-127]" mcc="272" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="IMS [SEC-IMS-27203-128]" mcc="272" mnc="03" apn="IMS" type="ims" protocol="IPV6" roaming_protocol="IPV6" />
+  <apn carrier="IMS [SEC-IMS-27411-129]" mcc="274" mnc="11" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="Magticom IMS [SEC-IMS-28202-130]" mcc="282" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="Vivacom IMS [SEC-IMS-28403-131]" mcc="284" mnc="03" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" />
+  <apn carrier="TURKCELL-IMS [SEC-IMS-28601-132]" mcc="286" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="VODAFONE IMS [SEC-IMS-28602-133]" mcc="286" mnc="02" apn="ims" type="ims" protocol="IP" roaming_protocol="IP" authtype="0" user_visible="false" />
+  <apn carrier="TURK TELEKOM IMS [SEC-IMS-28603-134]" mcc="286" mnc="03" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" />
+  <apn carrier="IMS [SEC-IMS-29341-135]" mcc="293" mnc="41" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-29401-136]" mcc="294" mnc="01" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" />
+  <apn carrier="VoLTE IMS [SEC-IMS-29403-137]" mcc="294" mnc="03" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" />
+  <apn carrier="Swisscom IMS [SEC-IMS-29501-138]" mcc="295" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-302220-139]" mcc="302" mnc="220" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV4V6" mvno_type="gid" mvno_match_data="54" mtu="1440" />
+  <apn carrier="IMS [SEC-IMS-302220-140]" mcc="302" mnc="220" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV4V6" mvno_type="gid" mvno_match_data="4B" mtu="1440" />
+  <apn carrier="IMS [SEC-IMS-302221-141]" mcc="302" mnc="221" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV4V6" mvno_type="gid" mvno_match_data="54" mtu="1440" />
+  <apn carrier="IMS [SEC-IMS-302221-142]" mcc="302" mnc="221" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV4V6" mvno_type="gid" mvno_match_data="4B" mtu="1440" />
+  <apn carrier="Eastlink VoLTE [SEC-IMS-302270-143]" mcc="302" mnc="270" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IP" />
+  <apn carrier="IMS [SEC-IMS-302500-144]" mcc="302" mnc="500" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" mvno_type="gid" mvno_match_data="53" mtu="1460" />
+  <apn carrier="IMS [SEC-IMS-302510-145]" mcc="302" mnc="510" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" mvno_type="gid" mvno_match_data="53" mtu="1460" />
+  <apn carrier="IMS [SEC-IMS-302520-146]" mcc="302" mnc="520" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" mvno_type="gid" mvno_match_data="53" mtu="1460" />
+  <apn carrier="IMS [SEC-IMS-302610-147]" mcc="302" mnc="610" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" mvno_type="gid" mvno_match_data="3E" mtu="1500" />
+  <apn carrier="IMS [SEC-IMS-302610-148]" mcc="302" mnc="610" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" mvno_type="gid" mvno_match_data="3D" mtu="1500" />
+  <apn carrier="Bluewire IMS [SEC-IMS-310000-149]" mcc="310" mnc="000" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="bluewire" />
+  <apn carrier="Flatwire IMS [SEC-IMS-310000-150]" mcc="310" mnc="000" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="flatwire" />
+  <apn carrier="Mobipcs IMS [SEC-IMS-310000-151]" mcc="310" mnc="000" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="mobipcs" />
+  <apn carrier="Mobilenation IMS [SEC-IMS-310000-152]" mcc="310" mnc="000" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="mobilenation" />
+  <apn carrier="Mohave IMS [SEC-IMS-310000-153]" mcc="310" mnc="000" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="mohave" />
+  <apn carrier="Peopleswire IMS [SEC-IMS-310000-154]" mcc="310" mnc="000" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="Peopleswire" />
+  <apn carrier="Revol IMS [SEC-IMS-310000-155]" mcc="310" mnc="000" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="revol" />
+  <apn carrier="Distribution IMS [SEC-IMS-310000-156]" mcc="310" mnc="000" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="distribution" />
+  <apn carrier="Verizon IMS [SEC-IMS-310004-157]" mcc="310" mnc="004" apn="IMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV6" bearer_bitmask="1|2|3|9|10|11|13|14|15|16|18" mvno_type="gid" mvno_match_data="BAE0000000000000" modem_cognitive="true" profile_id="2" max_conns="20" max_conns_time="300" />
+  <apn carrier="Tracfone IMS [SEC-IMS-310004-158]" mcc="310" mnc="004" apn="IMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV6" authtype="0" bearer_bitmask="1|2|3|9|10|11|13|14|15|18" modem_cognitive="true" profile_id="2" max_conns="20" max_conns_time="300" />
+  <apn carrier="VZW Test IMS [SEC-IMS-310028-159]" mcc="310" mnc="028" apn="IMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV6" bearer_bitmask="1|2|3|9|10|11|13|14|15|16|18" modem_cognitive="true" profile_id="2" max_conns="20" max_conns_time="300" />
+  <apn carrier="Itewire IMS [SEC-IMS-310032-160]" mcc="310" mnc="032" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="itewire" />
+  <apn carrier="Etex IMS [SEC-IMS-310035-161]" mcc="310" mnc="035" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="etex" />
+  <apn carrier="Mta IMS [SEC-IMS-310040-162]" mcc="310" mnc="040" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="mta" />
+  <apn carrier="Alaskacomm IMS [SEC-IMS-310050-163]" mcc="310" mnc="050" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="alaskacomm" />
+  <apn carrier="ATT IMS [SEC-IMS-310030-164]" mcc="310" mnc="030" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mtu="1430" />
+  <apn carrier="AIO IMS [SEC-IMS-310150-165]" mcc="310" mnc="150" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mtu="1430" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310160-166]" mcc="310" mnc="160" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="544D" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310160-167]" mcc="310" mnc="160" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310160-168]" mcc="310" mnc="160" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="6D38" mtu="1440" />
+  <apn carrier="ATT IMS [SEC-IMS-310170-169]" mcc="310" mnc="170" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mtu="1430" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310200-170]" mcc="310" mnc="200" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="544D" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310200-171]" mcc="310" mnc="200" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310200-172]" mcc="310" mnc="200" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="6D38" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310210-173]" mcc="310" mnc="210" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="544D" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310210-174]" mcc="310" mnc="210" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310210-175]" mcc="310" mnc="210" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="6D38" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310220-176]" mcc="310" mnc="220" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="544D" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310220-177]" mcc="310" mnc="220" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310220-178]" mcc="310" mnc="220" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="6D38" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310230-179]" mcc="310" mnc="230" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="544D" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310230-180]" mcc="310" mnc="230" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310230-181]" mcc="310" mnc="230" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="6D38" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310240-182]" mcc="310" mnc="240" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="544D" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310240-183]" mcc="310" mnc="240" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310240-184]" mcc="310" mnc="240" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="6D38" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310250-185]" mcc="310" mnc="250" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="544D" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310250-186]" mcc="310" mnc="250" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310250-187]" mcc="310" mnc="250" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="6D38" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310260-188]" mcc="310" mnc="260" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="544D" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310260-189]" mcc="310" mnc="260" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="6D38" mtu="1440" />
+  <apn carrier="Vodafone US IMS [SEC-IMS-310260-190]" mcc="310" mnc="260" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="2801" />
+  <apn carrier="CONSUMER IMS [SEC-IMS-310260-191]" mcc="310" mnc="260" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="2AC9" />
+  <apn carrier="Ultra Mobile IMS [SEC-IMS-310260-192]" mcc="310" mnc="260" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="4153" />
+  <apn carrier="Red Pocket IMS [SEC-IMS-310260-193]" mcc="310" mnc="260" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="4201" />
+  <apn carrier="Multibrand IMS [SEC-IMS-310260-194]" mcc="310" mnc="260" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="4753" />
+  <apn carrier="WalMart Family Mobile IMS [SEC-IMS-310260-195]" mcc="310" mnc="260" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="4D4B" />
+  <apn carrier="Simple IMS [SEC-IMS-310260-196]" mcc="310" mnc="260" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="534D" />
+  <apn carrier="Republic Wireless IMS [SEC-IMS-310260-197]" mcc="310" mnc="260" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="6134" />
+  <apn carrier="Ting IMS [SEC-IMS-310260-198]" mcc="310" mnc="260" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="6135" />
+  <apn carrier="LycaMobile IMS [SEC-IMS-310260-199]" mcc="310" mnc="260" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="6C79" />
+  <apn carrier="Solavei IMS [SEC-IMS-310260-200]" mcc="310" mnc="260" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="7376" />
+  <apn carrier="Tracfone - T Mobile IMS [SEC-IMS-310260-201]" mcc="310" mnc="260" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="deff" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310270-202]" mcc="310" mnc="270" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="544D" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310270-203]" mcc="310" mnc="270" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310270-204]" mcc="310" mnc="270" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="6D38" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310300-205]" mcc="310" mnc="300" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="544D" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310300-206]" mcc="310" mnc="300" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310300-207]" mcc="310" mnc="300" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="6D38" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310310-208]" mcc="310" mnc="310" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="544D" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310310-209]" mcc="310" mnc="310" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310310-210]" mcc="310" mnc="310" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="6D38" mtu="1440" />
+  <apn carrier="Alltel2 IMS [SEC-IMS-310330-211]" mcc="310" mnc="330" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="alltel2" />
+  <apn carrier="BST IMS [SEC-IMS-310332-212]" mcc="310" mnc="332" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IP" bearer_bitmask="14|18" />
+  <apn carrier="Pioneer IMS [SEC-IMS-310360-213]" mcc="310" mnc="360" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="pioneer" />
+  <apn carrier="ATT IMS [SEC-IMS-310380-214]" mcc="310" mnc="380" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mtu="1430" />
+  <apn carrier="ATT Enhancedphone IMS [SEC-IMS-310410-215]" mcc="310" mnc="410" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="gid" mvno_match_data="53FF" mtu="1430" />
+  <apn carrier="TFN ATT IMS [SEC-IMS-310410-216]" mcc="310" mnc="410" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="gid" mvno_match_data="deff" />
+  <apn carrier="TFN ATT IMS [SEC-IMS-310410-217]" mcc="310" mnc="410" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="gid" mvno_match_data="ddff" />
+  <apn carrier="Gci IMS [SEC-IMS-310430-218]" mcc="310" mnc="430" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="gci" />
+  <apn carrier="Viaero IMS [SEC-IMS-310450-219]" mcc="310" mnc="450" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310490-220]" mcc="310" mnc="490" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="544D" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310490-221]" mcc="310" mnc="490" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310490-222]" mcc="310" mnc="490" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="6D38" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310530-223]" mcc="310" mnc="530" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="544D" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310530-224]" mcc="310" mnc="530" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310530-225]" mcc="310" mnc="530" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="6D38" mtu="1440" />
+  <apn carrier="ATT IMS [SEC-IMS-310560-226]" mcc="310" mnc="560" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mtu="1430" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310580-227]" mcc="310" mnc="580" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="544D" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310580-228]" mcc="310" mnc="580" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310580-229]" mcc="310" mnc="580" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="6D38" mtu="1440" />
+  <apn carrier="Inland IMS [SEC-IMS-310580-230]" mcc="310" mnc="580" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="inland" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310590-231]" mcc="310" mnc="590" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="544D" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310590-232]" mcc="310" mnc="590" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310590-233]" mcc="310" mnc="590" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="6D38" mtu="1440" />
+  <apn carrier="Cellcom IMS [SEC-IMS-310600-234]" mcc="310" mnc="600" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="cellcom" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310640-235]" mcc="310" mnc="640" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="544D" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310640-236]" mcc="310" mnc="640" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310640-237]" mcc="310" mnc="640" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="6D38" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310660-238]" mcc="310" mnc="660" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="544D" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310660-239]" mcc="310" mnc="660" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310660-240]" mcc="310" mnc="660" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="6D38" mtu="1440" />
+  <apn carrier="Appalachian IMS [SEC-IMS-310750-241]" mcc="310" mnc="750" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="appalachian" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310800-242]" mcc="310" mnc="800" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="544D" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310800-243]" mcc="310" mnc="800" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mtu="1440" />
+  <apn carrier="T-Mobile IMS [SEC-IMS-310800-244]" mcc="310" mnc="800" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="6D38" mtu="1440" />
+  <apn carrier="Nepa IMS [SEC-IMS-310820-245]" mcc="310" mnc="820" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="nepa" />
+  <apn carrier="IOT IMS [SEC-IMS-310886-246]" mcc="310" mnc="886" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" mvno_type="gid" mvno_match_data="544D" />
+  <apn carrier="IOT IMS [SEC-IMS-310886-247]" mcc="310" mnc="886" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" mvno_type="gid" mvno_match_data="6D38" />
+  <apn carrier="Midrivers IMS [SEC-IMS-310900-248]" mcc="310" mnc="900" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="midrivers" />
+  <apn carrier="James Valley Cellular [SEC-IMS-310920-249]" mcc="310" mnc="920" apn="mobile.jvw.lte" type="default,supl,mms,fota,ims" protocol="IPV4V6" roaming_protocol="IP" />
+  <apn carrier="Coppervalley IMS [SEC-IMS-310930-250]" mcc="310" mnc="930" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="coppervalley" />
+  <apn carrier="ATT IMS [SEC-IMS-310950-251]" mcc="310" mnc="950" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mtu="1430" />
+  <apn carrier="Nntcwire IMS [SEC-IMS-310960-252]" mcc="310" mnc="960" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="nntcwire" />
+  <apn carrier="Silverstar IMS [SEC-IMS-310960-253]" mcc="310" mnc="960" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="silverstar" />
+  <apn carrier="Snakeriver IMS [SEC-IMS-310960-254]" mcc="310" mnc="960" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="snakeriver" />
+  <apn carrier="Southcentral IMS [SEC-IMS-310960-255]" mcc="310" mnc="960" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="southcentral" />
+  <apn carrier="Strata IMS [SEC-IMS-310960-256]" mcc="310" mnc="960" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="strata" />
+  <apn carrier="Syringa IMS [SEC-IMS-310960-257]" mcc="310" mnc="960" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="syringa" />
+  <apn carrier="Choice [SEC-IMS-311040-258]" mcc="311" mnc="040" apn="phone.mychoicewireless.net" type="default,supl,mms,ims" protocol="IPV4V6" roaming_protocol="IP" />
+  <apn carrier="Thumb IMS [SEC-IMS-311050-259]" mcc="311" mnc="050" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="thumbcellular" />
+  <apn carrier="Elementmobile IMS [SEC-IMS-311070-260]" mcc="311" mnc="070" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="elementmobile" />
+  <apn carrier="Sprocket IMS [SEC-IMS-311140-261]" mcc="311" mnc="140" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="sprocket" />
+  <apn carrier="ATT IMS [SEC-IMS-311180-262]" mcc="311" mnc="180" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mtu="1430" />
+  <apn carrier="ATT Enhancedphone IMS [SEC-IMS-311180-263]" mcc="311" mnc="180" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="gid" mvno_match_data="53FF" mtu="1430" />
+  <apn carrier="LTE IMS [SEC-IMS-311220-264]" mcc="311" mnc="220" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="LTE IMS [SEC-IMS-311221-265]" mcc="311" mnc="221" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="LTE IMS [SEC-IMS-311222-266]" mcc="311" mnc="222" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="LTE IMS [SEC-IMS-311223-267]" mcc="311" mnc="223" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="LTE IMS [SEC-IMS-311224-268]" mcc="311" mnc="224" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="LTE IMS [SEC-IMS-311225-269]" mcc="311" mnc="225" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="LTE IMS [SEC-IMS-311226-270]" mcc="311" mnc="226" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="LTE IMS [SEC-IMS-311227-271]" mcc="311" mnc="227" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="LTE IMS [SEC-IMS-311228-272]" mcc="311" mnc="228" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="LTE IMS [SEC-IMS-311229-273]" mcc="311" mnc="229" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="Verizon IMS [SEC-IMS-311270-274]" mcc="311" mnc="270" apn="IMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV6" bearer_bitmask="1|2|3|9|10|11|13|14|15|16|18" mvno_type="gid" mvno_match_data="BAE0000000000000" modem_cognitive="true" profile_id="2" max_conns="20" max_conns_time="300" />
+  <apn carrier="Leaco IMS [SEC-IMS-311310-275]" mcc="311" mnc="310" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="leaco" />
+  <apn carrier="Illinois Valley Cellular [SEC-IMS-311340-276]" mcc="311" mnc="340" apn="ivc.mymobiletxt.com" type="default,dun,supl,mms,fota,ims" protocol="IPV4V6" roaming_protocol="IP" />
+  <apn carrier="Nemont IMS [SEC-IMS-311350-277]" mcc="311" mnc="350" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="nemont" />
+  <apn carrier="Ericsson Test-SIM IMS [SEC-IMS-311390-278]" mcc="311" mnc="390" apn="IMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV6" bearer_bitmask="1|2|3|9|10|11|13|14|15|18" modem_cognitive="true" profile_id="2" max_conns="20" max_conns_time="300" />
+  <apn carrier="Chatmobrsa2 IMS [SEC-IMS-311410-279]" mcc="311" mnc="410" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="chatmobrsa2" />
+  <apn carrier="NW IMS [SEC-IMS-311420-280]" mcc="311" mnc="420" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="northwestcell" />
+  <apn carrier="Chatmobrsa1 IMS [SEC-IMS-311430-281]" mcc="311" mnc="430" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="chatmobrsa1" />
+  <apn carrier="Bluegrass IMS [SEC-IMS-311440-282]" mcc="311" mnc="440" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="bluegrass" />
+  <apn carrier="Ptci IMS [SEC-IMS-311450-283]" mcc="311" mnc="450" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="ptci" />
+  <apn carrier="Verizon IMS [SEC-IMS-311480-284]" mcc="311" mnc="480" apn="IMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV6" bearer_bitmask="1|2|3|9|10|11|13|14|15|18" mvno_type="gid" mvno_match_data="BAE0000000000000" modem_cognitive="true" profile_id="2" max_conns="20" max_conns_time="300" />
+  <apn carrier="Verizon IMS [SEC-IMS-311480-285]" mcc="311" mnc="480" apn="IMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV6" bearer_bitmask="1|2|3|9|10|11|13|14|15|18" mvno_type="gid" mvno_match_data="BA01470000000000" modem_cognitive="true" profile_id="2" max_conns="20" max_conns_time="300" />
+  <apn carrier="Verizon IMS [SEC-IMS-311480-286]" mcc="311" mnc="480" apn="IMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV6" bearer_bitmask="1|2|3|9|10|11|13|14|15|18" mvno_type="gid" mvno_match_data="BA01240000000000" modem_cognitive="true" profile_id="2" max_conns="20" max_conns_time="300" />
+  <apn carrier="Verizon IMS [SEC-IMS-311480-287]" mcc="311" mnc="480" apn="IMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV6" bearer_bitmask="1|2|3|9|10|11|13|14|15|18" mvno_type="gid" mvno_match_data="BA01460000000000" modem_cognitive="true" profile_id="2" max_conns="20" max_conns_time="300" />
+  <apn carrier="Verizon IMS [SEC-IMS-311480-288]" mcc="311" mnc="480" apn="IMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV6" bearer_bitmask="1|2|3|9|10|11|13|14|15|18" mvno_type="gid" mvno_match_data="BA01480000000000" modem_cognitive="true" profile_id="2" max_conns="20" max_conns_time="300" />
+  <apn carrier="Verizon IMS [SEC-IMS-311480-289]" mcc="311" mnc="480" apn="IMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV6" bearer_bitmask="1|2|3|9|10|11|13|14|15|18" mvno_type="gid" mvno_match_data="BA01390000000000" modem_cognitive="true" profile_id="2" max_conns="20" max_conns_time="300" />
+  <apn carrier="Verizon IMS [SEC-IMS-311480-290]" mcc="311" mnc="480" apn="IMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV6" bearer_bitmask="1|2|3|9|10|11|13|14|15|18" mvno_type="gid" mvno_match_data="BA01420000000000" modem_cognitive="true" profile_id="2" max_conns="20" max_conns_time="300" />
+  <apn carrier="Appalachian IMS [SEC-IMS-311480-291]" mcc="311" mnc="480" apn="VZWIMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV6" mvno_type="gid" mvno_match_data="BA00120000000000" />
+  <apn carrier="Bluegrass IMS [SEC-IMS-311480-292]" mcc="311" mnc="480" apn="VZWIMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV6" mvno_type="gid" mvno_match_data="BA00010000000000" />
+  <apn carrier="Cellcom IMS [SEC-IMS-311480-293]" mcc="311" mnc="480" apn="VZWIMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV6" mvno_type="gid" mvno_match_data="BA00040000000000" />
+  <apn carrier="Cross Telephone IMS [SEC-IMS-311480-294]" mcc="311" mnc="480" apn="VZWIMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV6" mvno_type="gid" mvno_match_data="BA00030000000000" />
+  <apn carrier="Chat Mobility IMS [SEC-IMS-311480-295]" mcc="311" mnc="480" apn="VZWIMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV6" mvno_type="gid" mvno_match_data="BA00130000000000" />
+  <apn carrier="Mid-Rivers IMS [SEC-IMS-311480-296]" mcc="311" mnc="480" apn="VZWIMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV6" mvno_type="gid" mvno_match_data="BA00180000000000" />
+  <apn carrier="North West MO Cellular IMS [SEC-IMS-311480-297]" mcc="311" mnc="480" apn="VZWIMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV6" mvno_type="gid" mvno_match_data="BA00150000000000" />
+  <apn carrier="Pioneer Cellular IMS [SEC-IMS-311480-298]" mcc="311" mnc="480" apn="VZWIMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV6" mvno_type="gid" mvno_match_data="BA00020000000000" />
+  <apn carrier="ThumbCell IMS [SEC-IMS-311480-299]" mcc="311" mnc="480" apn="VZWIMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV6" mvno_type="gid" mvno_match_data="BA00050000000000" />
+  <apn carrier="Copper Valley Wireless IMS [SEC-IMS-311480-300]" mcc="311" mnc="480" apn="VZWIMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV6" mvno_type="gid" mvno_match_data="BA00170000000000" />
+  <apn carrier="Triangle Communications IMS [SEC-IMS-311480-301]" mcc="311" mnc="480" apn="VZWIMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV6" mvno_type="gid" mvno_match_data="BA00220000000000" />
+  <apn carrier="Chariton Valley IMS [SEC-IMS-311480-302]" mcc="311" mnc="480" apn="VZWIMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV6" mvno_type="gid" mvno_match_data="BA00070000000000" />
+  <apn carrier="rinawireless IMS [SEC-IMS-311480-303]" mcc="311" mnc="480" apn="VZWIMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV6" mvno_type="gid" mvno_match_data="BA00090000000000" />
+  <apn carrier="rinawireless IMS [SEC-IMS-311480-304]" mcc="311" mnc="480" apn="VZWIMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV6" mvno_type="gid" mvno_match_data="BA00110000000000" />
+  <apn carrier="Tracfone IMS [SEC-IMS-311480-305]" mcc="311" mnc="480" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV6" mvno_type="gid" mvno_match_data="BA01270000000000" />
+  <apn carrier="Charter IMS [SEC-IMS-311480-306]" mcc="311" mnc="480" apn="IMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV6" mvno_type="gid" mvno_match_data="BA01450000000000" />
+  <apn carrier="Charter IMS [SEC-IMS-311480-307]" mcc="311" mnc="480" apn="IMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV6" mvno_type="gid" mvno_match_data="BA01490000000000" />
+  <apn carrier="LTE IMS [SEC-IMS-311580-308]" mcc="311" mnc="580" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="LTE IMS [SEC-IMS-311581-309]" mcc="311" mnc="581" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="LTE IMS [SEC-IMS-311582-310]" mcc="311" mnc="582" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="LTE IMS [SEC-IMS-311583-311]" mcc="311" mnc="583" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="LTE IMS [SEC-IMS-311584-312]" mcc="311" mnc="584" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="LTE IMS [SEC-IMS-311585-313]" mcc="311" mnc="585" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="LTE IMS [SEC-IMS-311586-314]" mcc="311" mnc="586" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="LTE IMS [SEC-IMS-311587-315]" mcc="311" mnc="587" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="LTE IMS [SEC-IMS-311588-316]" mcc="311" mnc="588" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="LTE IMS [SEC-IMS-311589-317]" mcc="311" mnc="589" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="Gsc IMS [SEC-IMS-311590-318]" mcc="311" mnc="590" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="gsc" />
+  <apn carrier="Cox IMS [SEC-IMS-311600-319]" mcc="311" mnc="600" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="cox" />
+  <apn carrier="Srtcomm IMS [SEC-IMS-311610-320]" mcc="311" mnc="610" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="srtcomm" />
+  <apn carrier="C Spire IMS [SEC-IMS-311630-321]" mcc="311" mnc="630" apn="ims.cs4glte.com" type="ims" protocol="IPV4V6" roaming_protocol="IP" />
+  <apn carrier="PPine Belt IMS [SEC-IMS-311670-322]" mcc="311" mnc="670" apn="ims.pinebelt.net" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="Mobile Nation [SEC-IMS-311910-323]" mcc="311" mnc="910" apn="mymn4g.net" type="default,dun,supl,mms,fota,ims" protocol="IPV4V6" roaming_protocol="IP" />
+  <apn carrier="Chariton IMS [SEC-IMS-311920-324]" mcc="311" mnc="920" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="charitonvalley" />
+  <apn carrier="Custer IMS [SEC-IMS-312040-325]" mcc="312" mnc="040" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="custer" />
+  <apn carrier="Chatmobility IMS [SEC-IMS-312160-326]" mcc="312" mnc="160" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="chatmobility" />
+  <apn carrier="Pioneer Cellular [SEC-IMS-312280-327]" mcc="312" mnc="280" apn="pioneerms" type="default,supl,mms,fota,ims" protocol="IPV4V6" roaming_protocol="IP" />
+  <apn carrier="Nex Tech Wireless IMS [SEC-IMS-312420-328]" mcc="312" mnc="420" apn="ims.lte.ntwls.com" type="ims" protocol="IPV4V6" roaming_protocol="IP" />
+  <apn carrier="Mid-Rivers IMS [SEC-IMS-312450-329]" mcc="312" mnc="450" apn="VZWIMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV6" mvno_type="gid" mvno_match_data="BA00180000000000" />
+  <apn carrier="ATT FirstNet IMS [SEC-IMS-312670-330]" mcc="312" mnc="670" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mtu="1430" />
+  <apn carrier="ATT FirstNet IMS [SEC-IMS-313130-331]" mcc="313" mnc="130" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mtu="1430" />
+  <apn carrier="ATT FirstNet IMS [SEC-IMS-313140-332]" mcc="313" mnc="140" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mtu="1430" />
+  <apn carrier="Verizon IMS [SEC-IMS-312770-333]" mcc="312" mnc="770" apn="IMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV6" bearer_bitmask="1|2|3|9|10|11|13|14|15|18" mvno_type="gid" mvno_match_data="BAE0000000000000" modem_cognitive="true" profile_id="2" max_conns="20" max_conns_time="300" />
+  <apn carrier="Tracfone IMS [SEC-IMS-312770-334]" mcc="312" mnc="770" apn="IMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV6" authtype="0" bearer_bitmask="1|2|3|9|10|11|13|14|15|18" modem_cognitive="true" profile_id="2" max_conns="20" max_conns_time="300" />
+  <apn carrier="ATT FirstNet IMS [SEC-IMS-313100-335]" mcc="313" mnc="100" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mtu="1430" />
+  <apn carrier="SPR IMS [SEC-IMS-310120-336]" mcc="310" mnc="120" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="000001FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF" />
+  <apn carrier="BST IMS [SEC-IMS-311870-337]" mcc="311" mnc="870" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="000002FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF" />
+  <apn carrier="VMU IMS [SEC-IMS-311490-338]" mcc="311" mnc="490" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="000003FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF" />
+  <apn carrier="SPR Prepaid IMS [SEC-IMS-312530-339]" mcc="312" mnc="530" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="000004FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF" />
+  <apn carrier="Virgin Evolution IMS [SEC-IMS-310000-340]" mcc="310" mnc="000" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="000005FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF" />
+  <apn carrier="Assurance Wireless IMS [SEC-IMS-311490-341]" mcc="311" mnc="490" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="000006FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF" />
+  <apn carrier="Openmobile IMS [SEC-IMS-330000-342]" mcc="330" mnc="000" apn="VZWIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="13" mvno_type="spn" mvno_match_data="openmobile" />
+  <apn carrier="IMS [SEC-IMS-330110-343]" mcc="330" mnc="110" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_editable="0" />
+  <apn carrier="Open Mobile [SEC-IMS-330120-344]" mcc="330" mnc="120" apn="sp.openmobilepr.com" type="default,mms,fota,ims" protocol="IPV4V6" roaming_protocol="IP" />
+  <apn carrier="IMS [SEC-IMS-334020-345]" mcc="334" mnc="020" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" user_editable="0" />
+  <apn carrier="IMS [SEC-IMS-33403-346]" mcc="334" mnc="03" apn="ims" type="ims" protocol="IP" roaming_protocol="IP" user_visible="false" user_editable="0" />
+  <apn carrier="IMS [SEC-IMS-334030-347]" mcc="334" mnc="030" apn="ims" type="ims" protocol="IP" roaming_protocol="IP" user_visible="false" user_editable="0" />
+  <apn carrier="IMS [SEC-IMS-33405-348]" mcc="334" mnc="05" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-334050-349]" mcc="334" mnc="050" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-334130-350]" mcc="334" mnc="130" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="imsi" mvno_match_data="3341300" user_editable="0" />
+  <apn carrier="IMS [SEC-IMS-334130-351]" mcc="334" mnc="130" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="imsi" mvno_match_data="3341301" user_editable="0" />
+  <apn carrier="IMS [SEC-IMS-334130-352]" mcc="334" mnc="130" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="imsi" mvno_match_data="3341302" user_editable="0" />
+  <apn carrier="IMS [SEC-IMS-334130-353]" mcc="334" mnc="130" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="imsi" mvno_match_data="3341303" user_editable="0" />
+  <apn carrier="IMS [SEC-IMS-334130-354]" mcc="334" mnc="130" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="imsi" mvno_match_data="3341304" user_editable="0" />
+  <apn carrier="IMS [SEC-IMS-334130-355]" mcc="334" mnc="130" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="imsi" mvno_match_data="3341305" user_editable="0" />
+  <apn carrier="IMS [SEC-IMS-334130-356]" mcc="334" mnc="130" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="imsi" mvno_match_data="3341306" user_editable="0" />
+  <apn carrier="IMS [SEC-IMS-334130-357]" mcc="334" mnc="130" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="imsi" mvno_match_data="3341307" user_editable="0" />
+  <apn carrier="IMS [SEC-IMS-334130-358]" mcc="334" mnc="130" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="imsi" mvno_match_data="3341308" user_editable="0" />
+  <apn carrier="IMS [SEC-IMS-334130-359]" mcc="334" mnc="130" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="imsi" mvno_match_data="3341309" user_editable="0" />
+  <apn carrier="IMS [SEC-IMS-334140-360]" mcc="334" mnc="140" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="jamims [SEC-IMS-338180-361]" mcc="338" mnc="180" apn="ims" type="ims" protocol="IPV4" roaming_protocol="IPV4" user_editable="0" />
+  <apn carrier="barims [SEC-IMS-342600-362]" mcc="342" mnc="600" apn="ims" type="ims" protocol="IPV4" roaming_protocol="IPV4" user_editable="0" />
+  <apn carrier="UTS Curacao IMS [SEC-IMS-36291-363]" mcc="362" mnc="91" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" user_editable="0" />
+  <apn carrier="Aliv IMS [SEC-IMS-36449-364]" mcc="364" mnc="49" apn="ims" type="ims" protocol="IP" roaming_protocol="IP" user_editable="0" />
+  <apn carrier="IMS [SEC-IMS-37001-365]" mcc="370" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_editable="0" />
+  <apn carrier="CLARO IMS [SEC-IMS-37002-366]" mcc="370" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_editable="0" />
+  <apn carrier="Vodafone IMS [SEC-IMS-40401-367]" mcc="404" mnc="01" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-40402-368]" mcc="404" mnc="02" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-40403-369]" mcc="404" mnc="03" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IDEA IMS [SEC-IMS-40404-370]" mcc="404" mnc="04" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="Vodafone IMS [SEC-IMS-40405-371]" mcc="404" mnc="05" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IDEA IMS [SEC-IMS-40407-372]" mcc="404" mnc="07" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-40410-373]" mcc="404" mnc="10" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="Vodafone IMS [SEC-IMS-40411-374]" mcc="404" mnc="11" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IDEA IMS [SEC-IMS-40412-375]" mcc="404" mnc="12" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="Vodafone IMS [SEC-IMS-40413-376]" mcc="404" mnc="13" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IDEA IMS [SEC-IMS-40414-377]" mcc="404" mnc="14" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="Vodafone IMS [SEC-IMS-40415-378]" mcc="404" mnc="15" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-40416-379]" mcc="404" mnc="16" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IDEA IMS [SEC-IMS-40419-380]" mcc="404" mnc="19" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="Vodafone IMS [SEC-IMS-40420-381]" mcc="404" mnc="20" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IDEA IMS [SEC-IMS-40422-382]" mcc="404" mnc="22" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IDEA IMS [SEC-IMS-40424-383]" mcc="404" mnc="24" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="Vodafone IMS [SEC-IMS-40427-384]" mcc="404" mnc="27" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="Vodafone IMS [SEC-IMS-40430-385]" mcc="404" mnc="30" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-40431-386]" mcc="404" mnc="31" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-40440-387]" mcc="404" mnc="40" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="Vodafone IMS [SEC-IMS-40443-388]" mcc="404" mnc="43" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IDEA IMS [SEC-IMS-40444-389]" mcc="404" mnc="44" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-40445-390]" mcc="404" mnc="45" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="Vodafone IMS [SEC-IMS-40446-391]" mcc="404" mnc="46" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-40449-392]" mcc="404" mnc="49" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IDEA IMS [SEC-IMS-40456-393]" mcc="404" mnc="56" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="Vodafone IMS [SEC-IMS-40460-394]" mcc="404" mnc="60" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-40470-395]" mcc="404" mnc="70" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IDEA IMS [SEC-IMS-40478-396]" mcc="404" mnc="78" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IDEA IMS [SEC-IMS-40482-397]" mcc="404" mnc="82" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="Vodafone IMS [SEC-IMS-40484-398]" mcc="404" mnc="84" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="Vodafone IMS [SEC-IMS-40486-399]" mcc="404" mnc="86" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IDEA IMS [SEC-IMS-40487-400]" mcc="404" mnc="87" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="Vodafone IMS [SEC-IMS-40488-401]" mcc="404" mnc="88" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IDEA IMS [SEC-IMS-40489-402]" mcc="404" mnc="89" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-40490-403]" mcc="404" mnc="90" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-40492-404]" mcc="404" mnc="92" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-40493-405]" mcc="404" mnc="93" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-40494-406]" mcc="404" mnc="94" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-40495-407]" mcc="404" mnc="95" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-40496-408]" mcc="404" mnc="96" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-40497-409]" mcc="404" mnc="97" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-40498-410]" mcc="404" mnc="98" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IDEA IMS [SEC-IMS-404891-411]" mcc="404" mnc="891" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-40551-412]" mcc="405" mnc="51" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-40552-413]" mcc="405" mnc="52" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-40553-414]" mcc="405" mnc="53" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-40554-415]" mcc="405" mnc="54" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-40555-416]" mcc="405" mnc="55" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-40556-417]" mcc="405" mnc="56" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="Vodafone IMS [SEC-IMS-40566-418]" mcc="405" mnc="66" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="Vodafone IMS [SEC-IMS-40567-419]" mcc="405" mnc="67" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IDEA IMS [SEC-IMS-40570-420]" mcc="405" mnc="70" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="Vodafone IMS [SEC-IMS-405750-421]" mcc="405" mnc="750" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="Vodafone IMS [SEC-IMS-405751-422]" mcc="405" mnc="751" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="Vodafone IMS [SEC-IMS-405752-423]" mcc="405" mnc="752" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="Vodafone IMS [SEC-IMS-405753-424]" mcc="405" mnc="753" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="Vodafone IMS [SEC-IMS-405754-425]" mcc="405" mnc="754" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="Vodafone IMS [SEC-IMS-405755-426]" mcc="405" mnc="755" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="Vodafone IMS [SEC-IMS-405756-427]" mcc="405" mnc="756" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-405780-428]" mcc="405" mnc="780" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-40578-429]" mcc="405" mnc="78" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IDEA IMS [SEC-IMS-405799-430]" mcc="405" mnc="799" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IDEA IMS [SEC-IMS-405845-431]" mcc="405" mnc="845" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IDEA IMS [SEC-IMS-405846-432]" mcc="405" mnc="846" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IDEA IMS [SEC-IMS-405847-433]" mcc="405" mnc="847" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IDEA IMS [SEC-IMS-405848-434]" mcc="405" mnc="848" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IDEA IMS [SEC-IMS-405849-435]" mcc="405" mnc="849" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IDEA IMS [SEC-IMS-405850-436]" mcc="405" mnc="850" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IDEA IMS [SEC-IMS-405851-437]" mcc="405" mnc="851" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IDEA IMS [SEC-IMS-405852-438]" mcc="405" mnc="852" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IDEA IMS [SEC-IMS-405853-439]" mcc="405" mnc="853" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-40587-440]" mcc="405" mnc="87" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IDEA IMS [SEC-IMS-405908-441]" mcc="405" mnc="908" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IDEA IMS [SEC-IMS-405909-442]" mcc="405" mnc="909" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IDEA IMS [SEC-IMS-405910-443]" mcc="405" mnc="910" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IDEA IMS [SEC-IMS-405911-444]" mcc="405" mnc="911" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-406977-445]" mcc="406" mnc="977" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-406978-446]" mcc="406" mnc="978" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-406981-447]" mcc="406" mnc="981" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-406994-448]" mcc="406" mnc="994" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-406999-449]" mcc="406" mnc="999" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-41302-450]" mcc="413" mnc="02" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-41902-451]" mcc="419" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" />
+  <apn carrier="IMS [SEC-IMS-41903-452]" mcc="419" mnc="03" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" />
+  <apn carrier="IMS [SEC-IMS-41904-453]" mcc="419" mnc="04" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" />
+  <apn carrier="IMS [SEC-IMS-42402-454]" mcc="424" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" />
+  <apn carrier="IMS [SEC-IMS-42501-455]" mcc="425" mnc="01" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-42510-456]" mcc="425" mnc="10" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" authtype="0" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-42604-457]" mcc="426" mnc="04" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="MCCI IMS [SEC-IMS-43211-458]" mcc="432" mnc="11" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" />
+  <apn carrier="Rakuten IMS [SEC-IMS-44011-459]" mcc="440" mnc="11" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="lte_ims [SEC-IMS-44007-460]" mcc="440" mnc="07" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="lte_ims [SEC-IMS-44008-461]" mcc="440" mnc="08" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="lte_ims [SEC-IMS-44050-462]" mcc="440" mnc="50" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="lte_ims [SEC-IMS-44051-463]" mcc="440" mnc="51" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="lte_ims [SEC-IMS-44052-464]" mcc="440" mnc="52" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="lte_ims [SEC-IMS-44053-465]" mcc="440" mnc="53" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="lte_ims [SEC-IMS-44054-466]" mcc="440" mnc="54" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="lte_ims [SEC-IMS-44055-467]" mcc="440" mnc="55" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="lte_ims [SEC-IMS-44056-468]" mcc="440" mnc="56" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="lte_ims [SEC-IMS-44070-469]" mcc="440" mnc="70" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="lte_ims [SEC-IMS-44071-470]" mcc="440" mnc="71" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="lte_ims [SEC-IMS-44072-471]" mcc="440" mnc="72" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="lte_ims [SEC-IMS-44073-472]" mcc="440" mnc="73" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="lte_ims [SEC-IMS-44074-473]" mcc="440" mnc="74" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="lte_ims [SEC-IMS-44075-474]" mcc="440" mnc="75" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="lte_ims [SEC-IMS-44076-475]" mcc="440" mnc="76" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="lte_ims [SEC-IMS-44077-476]" mcc="440" mnc="77" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="lte_ims [SEC-IMS-44078-477]" mcc="440" mnc="78" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="lte_ims [SEC-IMS-44079-478]" mcc="440" mnc="79" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="lte_ims [SEC-IMS-44088-479]" mcc="440" mnc="88" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="lte_ims [SEC-IMS-44089-480]" mcc="440" mnc="89" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="lte_ims [SEC-IMS-44170-481]" mcc="441" mnc="70" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="NSN IMS [SEC-IMS-45001-482]" mcc="450" mnc="01" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" />
+  <apn carrier="VN VINAPHONE IMS [SEC-IMS-45202-483]" mcc="452" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="VIETTEL IMS [SEC-IMS-45204-484]" mcc="452" mnc="04" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="VN Vietnamobile IMS [SEC-IMS-45205-485]" mcc="452" mnc="05" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mtu="1300" />
+  <apn carrier="IMS [SEC-IMS-45400-486]" mcc="454" mnc="00" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="csl IMS [SEC-IMS-45400-487]" mcc="454" mnc="00" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="01020000" />
+  <apn carrier="1O1O IMS [SEC-IMS-45400-488]" mcc="454" mnc="00" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="01010000" />
+  <apn carrier="SUN Mobile IMS [SEC-IMS-45400-489]" mcc="454" mnc="00" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="01030000" />
+  <apn carrier="IMS [SEC-IMS-45400-490]" mcc="454" mnc="00" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="01040000" />
+  <apn carrier="IMS [SEC-IMS-45400-491]" mcc="454" mnc="00" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="02020001" />
+  <apn carrier="IMS [SEC-IMS-45400-492]" mcc="454" mnc="00" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="02020002" />
+  <apn carrier="IMS [SEC-IMS-45400-493]" mcc="454" mnc="00" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="02030001" />
+  <apn carrier="IMS [SEC-IMS-45402-494]" mcc="454" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="csl IMS [SEC-IMS-45402-495]" mcc="454" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="01020000" />
+  <apn carrier="1O1O IMS [SEC-IMS-45402-496]" mcc="454" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="01010000" />
+  <apn carrier="SUN Mobile IMS [SEC-IMS-45402-497]" mcc="454" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="01030000" />
+  <apn carrier="IMS [SEC-IMS-45402-498]" mcc="454" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="01040000" />
+  <apn carrier="IMS [SEC-IMS-45402-499]" mcc="454" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="02020001" />
+  <apn carrier="IMS [SEC-IMS-45402-500]" mcc="454" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="02020002" />
+  <apn carrier="IMS [SEC-IMS-45402-501]" mcc="454" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="02030001" />
+  <apn carrier="3 IMS [SEC-IMS-45403-502]" mcc="454" mnc="03" apn="ims.lte.three.com.hk" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="0404" />
+  <apn carrier="Mo IMS [SEC-IMS-45403-503]" mcc="454" mnc="03" apn="ims.lte.three.com.hk" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="0405" />
+  <apn carrier="SmarTone IMS [SEC-IMS-45406-504]" mcc="454" mnc="06" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="2" bearer_bitmask="14|18" />
+  <apn carrier="CMHK IMS [SEC-IMS-45412-505]" mcc="454" mnc="12" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="CMHK IMS [SEC-IMS-45413-506]" mcc="454" mnc="13" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="SmarTone IMS [SEC-IMS-45415-507]" mcc="454" mnc="15" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="2" bearer_bitmask="14|18" />
+  <apn carrier="csl IMS [SEC-IMS-45416-508]" mcc="454" mnc="16" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="SmarTone IMS [SEC-IMS-45417-509]" mcc="454" mnc="17" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="2" bearer_bitmask="14|18" />
+  <apn carrier="IMS [SEC-IMS-45418-510]" mcc="454" mnc="18" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="csl IMS [SEC-IMS-45418-511]" mcc="454" mnc="18" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="01020000" />
+  <apn carrier="1O1O IMS [SEC-IMS-45418-512]" mcc="454" mnc="18" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="01010000" />
+  <apn carrier="SUN Mobile IMS [SEC-IMS-45418-513]" mcc="454" mnc="18" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="01030000" />
+  <apn carrier="IMS [SEC-IMS-45418-514]" mcc="454" mnc="18" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="01040000" />
+  <apn carrier="IMS [SEC-IMS-45418-515]" mcc="454" mnc="18" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="02020001" />
+  <apn carrier="IMS [SEC-IMS-45418-516]" mcc="454" mnc="18" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="02020002" />
+  <apn carrier="IMS [SEC-IMS-45418-517]" mcc="454" mnc="18" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" mvno_type="gid" mvno_match_data="02030001" />
+  <apn carrier="csl IMS [SEC-IMS-45419-518]" mcc="454" mnc="19" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="CTMVoLTE [SEC-IMS-45501-519]" mcc="455" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="CTMVoLTE [SEC-IMS-45501-520]" mcc="455" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" mvno_type="imsi" mvno_match_data="4550103" />
+  <apn carrier="ims [SEC-IMS-45502-521]" mcc="455" mnc="02" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" />
+  <apn carrier="3 Macau IMS [SEC-IMS-45503-522]" mcc="455" mnc="03" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="CTMVoLTE [SEC-IMS-45504-523]" mcc="455" mnc="04" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="3 Macau IMS [SEC-IMS-45505-524]" mcc="455" mnc="05" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="ims [SEC-IMS-45507-525]" mcc="455" mnc="07" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" />
+  <apn carrier="IMS [SEC-IMS-45601-526]" mcc="456" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" />
+  <apn carrier="IMS [SEC-IMS-45602-527]" mcc="456" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="IMS [SEC-IMS-45606-528]" mcc="456" mnc="06" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="IMS [SEC-IMS-45611-529]" mcc="456" mnc="11" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" />
+  <apn carrier="IMS [SEC-IMS-46000-530]" mcc="460" mnc="00" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="ims [SEC-IMS-46001-531]" mcc="460" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="IMS [SEC-IMS-46002-532]" mcc="460" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="IMS [SEC-IMS-46003-533]" mcc="460" mnc="03" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="IMS [SEC-IMS-46004-534]" mcc="460" mnc="04" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="IMS [SEC-IMS-46007-535]" mcc="460" mnc="07" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="IMS [SEC-IMS-46008-536]" mcc="460" mnc="08" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="ims [SEC-IMS-46009-537]" mcc="460" mnc="09" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="IMS [SEC-IMS-46011-538]" mcc="460" mnc="11" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="IMS [SEC-IMS-46012-539]" mcc="460" mnc="12" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="FarEasTone IMS [SEC-IMS-46601-540]" mcc="466" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="FarEasTone IMS [SEC-IMS-46603-541]" mcc="466" mnc="03" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="FarEasTone IMS [SEC-IMS-46688-542]" mcc="466" mnc="88" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="GT IMS [SEC-IMS-46605-543]" mcc="466" mnc="05" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="GT IMS [SEC-IMS-52505-544]" mcc="525" mnc="05" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="T STAR-IMS [SEC-IMS-46689-545]" mcc="466" mnc="89" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="CHT IMS [SEC-IMS-46692-546]" mcc="466" mnc="92" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="CHT IMS [SEC-IMS-46611-547]" mcc="466" mnc="11" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="14|18" />
+  <apn carrier="TWM IMS [SEC-IMS-46693-548]" mcc="466" mnc="93" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" />
+  <apn carrier="TWM IMS [SEC-IMS-46697-549]" mcc="466" mnc="97" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" />
+  <apn carrier="TWM IMS [SEC-IMS-46699-550]" mcc="466" mnc="99" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="14|18" />
+  <apn carrier="IMS [SEC-IMS-50216-551]" mcc="502" mnc="16" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" />
+  <apn carrier="IMS [SEC-IMS-50218-552]" mcc="502" mnc="18" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" />
+  <apn carrier="IMS [SEC-IMS-50501-553]" mcc="505" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" />
+  <apn carrier="Optus IMS [SEC-IMS-50502-554]" mcc="505" mnc="02" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV4V6" />
+  <apn carrier="Virgin IMS [SEC-IMS-50502-555]" mcc="505" mnc="02" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV4V6" mvno_type="imsi" mvno_match_data="505029" />
+  <apn carrier="IMS [SEC-IMS-50503-556]" mcc="505" mnc="03" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" />
+  <apn carrier="IMS [SEC-IMS-50506-557]" mcc="505" mnc="06" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" />
+  <apn carrier="IMS [SEC-IMS-50571-558]" mcc="505" mnc="71" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="IMS [SEC-IMS-50572-559]" mcc="505" mnc="72" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="IMS [SEC-IMS-51010-560]" mcc="510" mnc="10" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mtu="1300" />
+  <apn carrier="ims [SEC-IMS-51502-561]" mcc="515" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="TRUE-H IMS [SEC-IMS-52000-562]" mcc="520" mnc="00" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" />
+  <apn carrier="IMS [SEC-IMS-52003-563]" mcc="520" mnc="03" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" />
+  <apn carrier="TRUE-H IMS [SEC-IMS-52004-564]" mcc="520" mnc="04" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" />
+  <apn carrier="dtac IMS [SEC-IMS-52005-565]" mcc="520" mnc="05" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" authtype="1" />
+  <apn carrier="IMS [SEC-IMS-52501-566]" mcc="525" mnc="01" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" authtype="1" />
+  <apn carrier="IMS [SEC-IMS-52502-567]" mcc="525" mnc="02" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" authtype="1" />
+  <apn carrier="IMS [SEC-IMS-52503-568]" mcc="525" mnc="03" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" />
+  <apn carrier="IMS [SEC-IMS-53001-569]" mcc="530" mnc="01" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="ims [SEC-IMS-53005-570]" mcc="530" mnc="05" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" authtype="1" mvno_type="spn" mvno_match_data="Spark NZ" />
+  <apn carrier="ims [SEC-IMS-53005-571]" mcc="530" mnc="05" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" authtype="1" mvno_type="spn" mvno_match_data="Telecom NZ" />
+  <apn carrier="IMS [SEC-IMS-544110-572]" mcc="544" mnc="110" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="IMS [SEC-IMS-60402-573]" mcc="604" mnc="02" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" />
+  <apn carrier="IMS [SEC-IMS-65501-574]" mcc="655" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="Cell C IMS [SEC-IMS-65507-575]" mcc="655" mnc="07" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="Claro_GT IMS [SEC-IMS-70401-576]" mcc="704" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_editable="0" />
+  <apn carrier="IMS TIGO GT [SEC-IMS-70402-577]" mcc="704" mnc="02" apn="ims" type="ims" protocol="IP" roaming_protocol="IP" user_visible="false" user_editable="0" />
+  <apn carrier="Claro_SV IMS [SEC-IMS-70601-578]" mcc="706" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_editable="0" />
+  <apn carrier="IMS TIGO SV [SEC-IMS-70603-579]" mcc="706" mnc="03" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" user_editable="0" />
+  <apn carrier="Claro_HN IMS [SEC-IMS-708001-580]" mcc="708" mnc="001" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_editable="0" />
+  <apn carrier="IMS TIGO HN [SEC-IMS-70802-581]" mcc="708" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" user_editable="0" />
+  <apn carrier="IMS TIGO HN [SEC-IMS-708020-582]" mcc="708" mnc="020" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="Claro_NI IMS [SEC-IMS-71021-583]" mcc="710" mnc="21" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_editable="0" />
+  <apn carrier="IMS TIGO NI [SEC-IMS-710300-584]" mcc="710" mnc="300" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" user_editable="0" />
+  <apn carrier="Claro_CR IMS [SEC-IMS-71203-585]" mcc="712" mnc="03" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_editable="0" />
+  <apn carrier="PCW IMS [SEC-IMS-71401-586]" mcc="714" mnc="01" apn="ims" type="ims" protocol="IPV4" roaming_protocol="IPV4" />
+  <apn carrier="IMS TIGO PA [SEC-IMS-71402-587]" mcc="714" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" user_editable="0" />
+  <apn carrier="IMS TIGO PA [SEC-IMS-71420-588]" mcc="714" mnc="20" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="Claro_PA IMS [SEC-IMS-71403-589]" mcc="714" mnc="03" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_editable="0" />
+  <apn carrier="IMS [SEC-IMS-71606-590]" mcc="716" mnc="06" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-71610-591]" mcc="716" mnc="10" apn="ims" type="ims" protocol="IP" roaming_protocol="IP" user_editable="0" />
+  <apn carrier="Entel IMS [SEC-IMS-71617-592]" mcc="716" mnc="17" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_editable="0" />
+  <apn carrier="Movistar IMS [SEC-IMS-72207-593]" mcc="722" mnc="07" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" user_visible="false" user_editable="0" />
+  <apn carrier="Movistar IMS [SEC-IMS-722070-594]" mcc="722" mnc="070" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" user_visible="false" user_editable="0" />
+  <apn carrier="IMS [SEC-IMS-72231-595]" mcc="722" mnc="31" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" user_editable="0" />
+  <apn carrier="IMS [SEC-IMS-722310-596]" mcc="722" mnc="310" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" user_editable="0" />
+  <apn carrier="Personal IMS [SEC-IMS-72234-597]" mcc="722" mnc="34" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_editable="0" />
+  <apn carrier="Personal IMS [SEC-IMS-722341-598]" mcc="722" mnc="341" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_editable="0" />
+  <apn carrier="TIM IMS [SEC-IMS-72402-599]" mcc="724" mnc="02" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" />
+  <apn carrier="TIM IMS [SEC-IMS-72403-600]" mcc="724" mnc="03" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" />
+  <apn carrier="TIM IMS [SEC-IMS-72404-601]" mcc="724" mnc="04" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" />
+  <apn carrier="Claro IMS [SEC-IMS-72405-602]" mcc="724" mnc="05" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="Vivo IMS [SEC-IMS-72406-603]" mcc="724" mnc="06" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" user_editable="0" />
+  <apn carrier="Vivo IMS [SEC-IMS-72410-604]" mcc="724" mnc="10" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" user_editable="0" />
+  <apn carrier="Vivo IMS [SEC-IMS-72411-605]" mcc="724" mnc="11" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" user_editable="0" />
+  <apn carrier="Vivo IMS [SEC-IMS-72423-606]" mcc="724" mnc="23" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" user_editable="0" />
+  <apn carrier="IMS [SEC-IMS-73001-607]" mcc="730" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" user_editable="0" />
+  <apn carrier="Movistar IMS [SEC-IMS-73002-608]" mcc="730" mnc="02" apn="ims" type="ims" protocol="IP" roaming_protocol="IP" user_editable="0" />
+  <apn carrier="IMS Claro [SEC-IMS-73003-609]" mcc="730" mnc="03" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="IMS VTR CL [SEC-IMS-73008-610]" mcc="730" mnc="08" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" user_editable="0" />
+  <apn carrier="IMS [SEC-IMS-73009-611]" mcc="730" mnc="09" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" user_editable="0" />
+  <apn carrier="IMS [SEC-IMS-73010-612]" mcc="730" mnc="10" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" user_editable="0" />
+  <apn carrier="IMS [SEC-IMS-73021-613]" mcc="730" mnc="21" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="IMS Claro [SEC-IMS-73023-614]" mcc="730" mnc="23" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="IMS [SEC-IMS-732101-615]" mcc="732" mnc="101" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" user_editable="0" />
+  <apn carrier="IMS [SEC-IMS-732103-616]" mcc="732" mnc="103" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" user_editable="0" />
+  <apn carrier="IMS [SEC-IMS-732111-617]" mcc="732" mnc="111" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" user_editable="0" />
+  <apn carrier="Movistar IMS [SEC-IMS-732123-618]" mcc="732" mnc="123" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" user_editable="0" />
+  <apn carrier="Avantel LTE HD [SEC-IMS-732130-619]" mcc="732" mnc="130" apn="ims.avt.com" type="ims" protocol="IPV4" roaming_protocol="IPV4" />
+  <apn carrier="WOM Vo4G [SEC-IMS-732360-620]" mcc="732" mnc="360" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_editable="0" />
+  <apn carrier="ENTELIMS [SEC-IMS-73602-621]" mcc="736" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_editable="0" />
+  <apn carrier="IMSTIGO [SEC-IMS-73603-622]" mcc="736" mnc="03" apn="ims" type="ims" protocol="IPV4" roaming_protocol="IPV4" user_editable="0" />
+  <apn carrier="Movistar IMS [SEC-IMS-74000-623]" mcc="740" mnc="00" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" user_editable="0" />
+  <apn carrier="IMS [SEC-IMS-74001-624]" mcc="740" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" user_editable="0" />
+  <apn carrier="CNT VoLTE [SEC-IMS-74002-625]" mcc="740" mnc="02" apn="ims" type="ims" protocol="IPV4" roaming_protocol="IPV4" user_visible="false" user_editable="0" />
+  <apn carrier="IMS TIGO PY [SEC-IMS-74404-626]" mcc="744" mnc="04" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" user_editable="0" />
+  <apn carrier="IMS PERSONAL PY [SEC-IMS-74405-627]" mcc="744" mnc="05" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" user_editable="0" />
+  <apn carrier="IMS APN [SEC-IMS-74807-628]" mcc="748" mnc="07" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" user_visible="false" user_editable="0" />
+  <apn carrier="IMS [SEC-IMS-74810-629]" mcc="748" mnc="10" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" user_editable="0" />
+  <apn carrier="Sberbank-Telecom IMS [SEC-IMS-250050-630]" mcc="250" mnc="050" apn="ims.sberbank-tele.com" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="Verizon CDMA [SEC-IMS-310004-631]" mcc="310" mnc="004" apn="cdma" type="default,dun,supl,cbs,mms,fota,ims,ia,bip" protocol="IPV4" roaming_protocol="IPV4" bearer_bitmask="4|5|6|7|8|12" mvno_type="gid" mvno_match_data="BAE0000000000000" />
+  <apn carrier="Sprint CDMA [SEC-IMS-310028-632]" mcc="310" mnc="028" apn="cdma" type="default,dun,supl,mms,fota,ims,ia,bip" protocol="IPV4" roaming_protocol="IPV4" bearer_bitmask="4|5|6|7|8|12" />
+  <apn carrier="Sprint CDMA [SEC-IMS-310332-633]" mcc="310" mnc="332" apn="cdma" type="default,dun,supl,mms,fota,ims,ia,bip" protocol="IPV4" roaming_protocol="IPV4" bearer_bitmask="4|5|6|7|8|12" />
+  <apn carrier="VZW Test IMS [SEC-IMS-311028-634]" mcc="311" mnc="028" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV6" bearer_bitmask="1|2|3|9|10|11|13|14|15|16|18" />
+  <apn carrier="Verizon CDMA [SEC-IMS-311028-635]" mcc="311" mnc="028" apn="cdma" type="default,dun,supl,cbs,mms,fota,ims,ia,bip" protocol="IPV4" roaming_protocol="IPV4" bearer_bitmask="4|5|6|7|8|12" />
+  <apn carrier="USC CDMA [SEC-IMS-311220-636]" mcc="311" mnc="220" apn="cdma" type="default,dun,hipri,cbs,mms,fota,ims,bip" protocol="IPV4" roaming_protocol="IPV4" bearer_bitmask="4|5|6|7|8|12" />
+  <apn carrier="USC CDMA [SEC-IMS-311221-637]" mcc="311" mnc="221" apn="cdma" type="default,dun,hipri,cbs,mms,fota,ims,bip" protocol="IPV4" roaming_protocol="IPV4" bearer_bitmask="4|5|6|7|8|12" />
+  <apn carrier="USC CDMA [SEC-IMS-311222-638]" mcc="311" mnc="222" apn="cdma" type="default,dun,hipri,cbs,mms,fota,ims,bip" protocol="IPV4" roaming_protocol="IPV4" bearer_bitmask="4|5|6|7|8|12" />
+  <apn carrier="USC CDMA [SEC-IMS-311223-639]" mcc="311" mnc="223" apn="cdma" type="default,dun,hipri,cbs,mms,fota,ims,bip" protocol="IPV4" roaming_protocol="IPV4" bearer_bitmask="4|5|6|7|8|12" />
+  <apn carrier="USC CDMA [SEC-IMS-311224-640]" mcc="311" mnc="224" apn="cdma" type="default,dun,hipri,cbs,mms,fota,ims,bip" protocol="IPV4" roaming_protocol="IPV4" bearer_bitmask="4|5|6|7|8|12" />
+  <apn carrier="USC CDMA [SEC-IMS-311225-641]" mcc="311" mnc="225" apn="cdma" type="default,dun,hipri,cbs,mms,fota,ims,bip" protocol="IPV4" roaming_protocol="IPV4" bearer_bitmask="4|5|6|7|8|12" />
+  <apn carrier="USC CDMA [SEC-IMS-311226-642]" mcc="311" mnc="226" apn="cdma" type="default,dun,hipri,cbs,mms,fota,ims,bip" protocol="IPV4" roaming_protocol="IPV4" bearer_bitmask="4|5|6|7|8|12" />
+  <apn carrier="USC CDMA [SEC-IMS-311227-643]" mcc="311" mnc="227" apn="cdma" type="default,dun,hipri,cbs,mms,fota,ims,bip" protocol="IPV4" roaming_protocol="IPV4" bearer_bitmask="4|5|6|7|8|12" />
+  <apn carrier="USC CDMA [SEC-IMS-311228-644]" mcc="311" mnc="228" apn="cdma" type="default,dun,hipri,cbs,mms,fota,ims,bip" protocol="IPV4" roaming_protocol="IPV4" bearer_bitmask="4|5|6|7|8|12" />
+  <apn carrier="USC CDMA [SEC-IMS-311229-645]" mcc="311" mnc="229" apn="cdma" type="default,dun,hipri,cbs,mms,fota,ims,bip" protocol="IPV4" roaming_protocol="IPV4" bearer_bitmask="4|5|6|7|8|12" />
+  <apn carrier="Verizon CDMA [SEC-IMS-311270-646]" mcc="311" mnc="270" apn="cdma" type="default,dun,supl,cbs,mms,fota,ims,ia,bip" protocol="IPV4" roaming_protocol="IPV4" bearer_bitmask="4|5|6|7|8|12" mvno_type="gid" mvno_match_data="BAE0000000000000" />
+  <apn carrier="BST IMS [SEC-IMS-311328-647]" mcc="311" mnc="328" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4" bearer_bitmask="14|18" />
+  <apn carrier="Sprint CDMA [SEC-IMS-311328-648]" mcc="311" mnc="328" apn="cdma" type="default,dun,supl,mms,fota,ims,ia,bip" protocol="IPV4" roaming_protocol="IPV4" bearer_bitmask="4|5|6|7|8|12" />
+  <apn carrier="Sprint CDMA [SEC-IMS-311390-649]" mcc="311" mnc="390" apn="cdma" type="default,dun,supl,mms,fota,ims,ia,bip" protocol="IPV4" roaming_protocol="IPV4" bearer_bitmask="4|5|6|7|8|12" />
+  <apn carrier="Verizon CDMA [SEC-IMS-311390-650]" mcc="311" mnc="390" apn="cdma" type="default,dun,supl,cbs,mms,fota,ims,ia,bip" protocol="IPV4" roaming_protocol="IPV4" bearer_bitmask="4|5|6|7|8|12" mvno_type="gid" mvno_match_data="BAE0000000000000" />
+  <apn carrier="Comcast CDMA [SEC-IMS-311480-651]" mcc="311" mnc="480" apn="cdma" type="default,dun,supl,cbs,mms,fota,ims,ia,bip" protocol="IPV4V6" roaming_protocol="IPV4" bearer_bitmask="4|5|6|7|8|12" mvno_type="gid" mvno_match_data="BA01450000000000" />
+  <apn carrier="Verizon CDMA [SEC-IMS-311480-652]" mcc="311" mnc="480" apn="cdma" type="default,dun,supl,cbs,mms,fota,ims,ia,bip" protocol="IPV4" roaming_protocol="IPV4" bearer_bitmask="4|5|6|7|8|12" mvno_type="gid" mvno_match_data="BAE0000000000000" />
+  <apn carrier="USC CDMA [SEC-IMS-311580-653]" mcc="311" mnc="580" apn="cdma" type="default,dun,hipri,cbs,mms,fota,ims,bip" protocol="IPV4" roaming_protocol="IPV4" bearer_bitmask="4|5|6|7|8|12" />
+  <apn carrier="USC CDMA [SEC-IMS-311581-654]" mcc="311" mnc="581" apn="cdma" type="default,dun,hipri,cbs,mms,fota,ims,bip" protocol="IPV4" roaming_protocol="IPV4" bearer_bitmask="4|5|6|7|8|12" />
+  <apn carrier="USC CDMA [SEC-IMS-311582-655]" mcc="311" mnc="582" apn="cdma" type="default,dun,hipri,cbs,mms,fota,ims,bip" protocol="IPV4" roaming_protocol="IPV4" bearer_bitmask="4|5|6|7|8|12" />
+  <apn carrier="USC CDMA [SEC-IMS-311583-656]" mcc="311" mnc="583" apn="cdma" type="default,dun,hipri,cbs,mms,fota,ims,bip" protocol="IPV4" roaming_protocol="IPV4" bearer_bitmask="4|5|6|7|8|12" />
+  <apn carrier="USC CDMA [SEC-IMS-311584-657]" mcc="311" mnc="584" apn="cdma" type="default,dun,hipri,cbs,mms,fota,ims,bip" protocol="IPV4" roaming_protocol="IPV4" bearer_bitmask="4|5|6|7|8|12" />
+  <apn carrier="USC CDMA [SEC-IMS-311585-658]" mcc="311" mnc="585" apn="cdma" type="default,dun,hipri,cbs,mms,fota,ims,bip" protocol="IPV4" roaming_protocol="IPV4" bearer_bitmask="4|5|6|7|8|12" />
+  <apn carrier="USC CDMA [SEC-IMS-311586-659]" mcc="311" mnc="586" apn="cdma" type="default,dun,hipri,cbs,mms,fota,ims,bip" protocol="IPV4" roaming_protocol="IPV4" bearer_bitmask="4|5|6|7|8|12" />
+  <apn carrier="USC CDMA [SEC-IMS-311587-660]" mcc="311" mnc="587" apn="cdma" type="default,dun,hipri,cbs,mms,fota,ims,bip" protocol="IPV4" roaming_protocol="IPV4" bearer_bitmask="4|5|6|7|8|12" />
+  <apn carrier="USC CDMA [SEC-IMS-311588-661]" mcc="311" mnc="588" apn="cdma" type="default,dun,hipri,cbs,mms,fota,ims,bip" protocol="IPV4" roaming_protocol="IPV4" bearer_bitmask="4|5|6|7|8|12" />
+  <apn carrier="USC CDMA [SEC-IMS-311589-662]" mcc="311" mnc="589" apn="cdma" type="default,dun,hipri,cbs,mms,fota,ims,bip" protocol="IPV4" roaming_protocol="IPV4" bearer_bitmask="4|5|6|7|8|12" />
+  <apn carrier="IMS [SEC-IMS-53024-663]" mcc="530" mnc="24" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn carrier="MTN GH IMS [SEC-IMS-62001-664]" mcc="620" mnc="01" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="Safaricom IMS [SEC-IMS-63902-665]" mcc="639" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="3 AT ims [SEC-IMS-23205-666]" mcc="232" mnc="05" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="3 AT ims [SEC-IMS-23210-667]" mcc="232" mnc="10" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="3 AT ims [SEC-IMS-23214-668]" mcc="232" mnc="14" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="upc ch IMS [SEC-IMS-22853-669]" mcc="228" mnc="53" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" user_visible="false" />
+  <apn carrier="Telecom Liechtenstein IMS [SEC-IMS-29505-670]" mcc="295" mnc="05" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="Telenor BG Telenor IMS [SEC-IMS-28405-671]" mcc="284" mnc="05" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="A1 BG A1 IMS [SEC-IMS-28401-672]" mcc="284" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="Robi IMS [SEC-IMS-47002-673]" mcc="470" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="Airtel IMS [SEC-IMS-47007-674]" mcc="470" mnc="07" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="Grameenphone IMS [SEC-IMS-47001-675]" mcc="470" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="SberMobile SberMobile IMS [SEC-IMS-25050-676]" mcc="250" mnc="50" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="SberMobile SberMobile IMS [SEC-IMS-25020-677]" mcc="250" mnc="20" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="A1 A1 IMS [SEC-IMS-25701-678]" mcc="257" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="Vodafone ims [SEC-IMS-60202-679]" mcc="602" mnc="02" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" user_visible="false" />
+  <apn carrier="Etisalat IMS [SEC-IMS-60203-680]" mcc="602" mnc="03" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IP" user_visible="false" />
+  <apn carrier="Cellcom IMS [SEC-IMS-42502-681]" mcc="425" mnc="02" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="PCL IMS [SEC-IMS-42503-682]" mcc="425" mnc="03" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV6" authtype="0" user_visible="false" />
+  <apn carrier="HOT MOBILE IMS [SEC-IMS-42507-683]" mcc="425" mnc="07" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="WINDTRE ims [SEC-IMS-22299-684]" mcc="222" mnc="99" apn="ims" type="ims" protocol="IP" roaming_protocol="IP" authtype="0" user_visible="false" />
+  <apn carrier="STC IMS [SEC-IMS-42001-685]" mcc="420" mnc="01" apn="ims" type="ims" protocol="IP" roaming_protocol="IP" authtype="0" user_visible="false" />
+  <apn carrier="Zain IMS [SEC-IMS-42004-686]" mcc="420" mnc="04" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="Mobily Prepaid IMS [SEC-IMS-42003-687]" mcc="420" mnc="03" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="Orange B Orange B IMS [SEC-IMS-20610-688]" mcc="206" mnc="10" apn="ims" type="ims" protocol="IP" roaming_protocol="IP" authtype="0" user_visible="false" />
+  <apn carrier="BASE BASE IMS [SEC-IMS-20620-689]" mcc="206" mnc="20" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" user_visible="false" />
+  <apn carrier="Orange LUX Orange LUX IMS [SEC-IMS-27099-690]" mcc="270" mnc="99" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" user_visible="false" />
+  <apn carrier="AIRBUS IMS [SEC-IMS-334130-691]" mcc="334" mnc="130" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="Telenor IMS [SEC-IMS-41406-692]" mcc="414" mnc="06" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" user_visible="false" />
+  <apn carrier="MYTEL MYTEL IMS [SEC-IMS-41409-693]" mcc="414" mnc="09" apn="mytel-ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" user_visible="false" />
+  <apn carrier="TELIA DK IMS [SEC-IMS-23820-694]" mcc="238" mnc="20" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="TELIA DK IMS [SEC-IMS-23830-695]" mcc="238" mnc="30" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="ice IMS [SEC-IMS-24214-696]" mcc="242" mnc="14" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" authtype="0" user_visible="false" />
+  <apn carrier="Tele Greenland IMS [SEC-IMS-29001-697]" mcc="290" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="Orange IMS [SEC-IMS-23101-698]" mcc="231" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="T-Mobile SK Telekom IMS [SEC-IMS-23102-699]" mcc="231" mnc="02" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="4KA SK IMS [SEC-IMS-23103-700]" mcc="231" mnc="03" apn="ims" type="ims" protocol="IP" roaming_protocol="IP" authtype="0" user_visible="false" />
+  <apn carrier="O2 - SK O2 VoLTE Hlas [SEC-IMS-23106-701]" mcc="231" mnc="06" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" authtype="1" user_visible="false" />
+  <apn carrier="Jazz IMS [SEC-IMS-41001-702]" mcc="410" mnc="01" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" user_visible="false" />
+  <apn carrier="Jazz IMS [SEC-IMS-41007-703]" mcc="410" mnc="07" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" user_visible="false" />
+  <apn carrier="ZONG IMS [SEC-IMS-41004-704]" mcc="410" mnc="04" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" user_visible="false" />
+  <apn carrier="Telenor Telenor IMS [SEC-IMS-41006-705]" mcc="410" mnc="06" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="Orange Orange IMS [SEC-IMS-21403-706]" mcc="214" mnc="03" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" user_visible="false" />
+  <apn carrier="Tele2 Tele2 IMS [SEC-IMS-20402-707]" mcc="204" mnc="02" apn="IMS" type="ims" protocol="IPV6" roaming_protocol="IPV6" authtype="0" user_visible="false" />
+  <apn carrier="RO Orange Orange Voce [SEC-IMS-22610-708]" mcc="226" mnc="10" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" authtype="0" user_visible="false" />
+  <apn carrier="Telenor Telenor IMS [SEC-IMS-22001-709]" mcc="220" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="Telemach Telemach IMS [SEC-IMS-29370-710]" mcc="293" mnc="70" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="T-2 T-2 Internet [SEC-IMS-29364-711]" mcc="293" mnc="64" apn="internet.t-2.net" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" user_visible="false" />
+  <apn carrier="T-2 T-2 Internet [SEC-IMS-21407-712]" mcc="214" mnc="07" apn="internet.t-2.net" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" user_visible="false" />
+  <apn carrier="Vip SRB IMS [SEC-IMS-22005-713]" mcc="220" mnc="05" apn="ims" type="ims" protocol="IP" roaming_protocol="IP" user_visible="false" />
+  <apn carrier="mt:s IMS [SEC-IMS-22003-714]" mcc="220" mnc="03" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="Vodafone AL IMS [SEC-IMS-27602-715]" mcc="276" mnc="02" apn="ims" type="ims" protocol="IP" roaming_protocol="IP" user_visible="false" />
+  <apn carrier="Telekom.al IMS [SEC-IMS-27601-716]" mcc="276" mnc="01" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="Kyivstar Kyivstar Internet [SEC-IMS-25503-717]" mcc="255" mnc="03" apn="internet" type="ims" protocol="IPV4V6" roaming_protocol="IP" authtype="1" user_visible="false" />
+  <apn carrier="Orange MD Orange IMS [SEC-IMS-25901-718]" mcc="259" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IP" user_visible="false" />
+  <apn carrier="ALTEL 4G ALTEL 4G IMS [SEC-IMS-40107-719]" mcc="401" mnc="07" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="Tele2 IMS [SEC-IMS-40177-720]" mcc="401" mnc="77" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="Beeline Beeline IMS [SEC-IMS-40101-721]" mcc="401" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="Mobitel Mobitel-IMS [SEC-IMS-41301-722]" mcc="413" mnc="01" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="Ooredoo Maldives IMS [SEC-IMS-47202-723]" mcc="472" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="MTN IMS [SEC-IMS-43235-724]" mcc="432" mnc="35" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="Claro_CR IMS [SEC-IMS-712030-725]" mcc="712" mnc="030" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="Claro_NI_NEN IMS [SEC-IMS-710730-726]" mcc="710" mnc="730" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="NOS ims [SEC-IMS-26803-727]" mcc="268" mnc="03" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IP" user_visible="false" />
+  <apn carrier="F SFR SFR IMS [SEC-IMS-20811-728]" mcc="208" mnc="11" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="Orange (647 00) IMS [SEC-IMS-64700-729]" mcc="647" mnc="00" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" user_visible="false" />
+  <apn carrier="vodafone HU IMS [SEC-IMS-21670-730]" mcc="216" mnc="70" apn="ims" type="ims" protocol="IP" roaming_protocol="IP" authtype="0" user_visible="false" />
+  <apn carrier="Orange Orange IMS [SEC-IMS-26003-731]" mcc="260" mnc="03" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="0" user_visible="false" />
+  <apn carrier="Sky IMS [SEC-IMS-23457-732]" mcc="234" mnc="57" apn="ims" type="ims" protocol="IP" roaming_protocol="IP" user_visible="false" />
+  <apn carrier="Virgin ims [SEC-IMS-23438-733]" mcc="234" mnc="38" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" user_visible="false" />
+  <apn carrier="Vodafone Zambia ims [SEC-IMS-64505-734]" mcc="645" mnc="05" apn="ims" type="ims" protocol="IP" roaming_protocol="IP" authtype="1" user_visible="false" />
+  <apn carrier="Yes 4G IMS [SEC-IMS-502152-735]" mcc="502" mnc="152" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV6" authtype="1" user_visible="false" />
+  <apn carrier="Unifi IMS [SEC-IMS-502153-736]" mcc="502" mnc="153" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" user_visible="false" />
+  <apn carrier="CELCOM IMS [SEC-IMS-50219-737]" mcc="502" mnc="19" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" user_visible="false" />
+  <apn carrier="MAXIS IMS [SEC-IMS-50212-738]" mcc="502" mnc="12" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" authtype="1" user_visible="false" />
+  <apn carrier="ZAIN BH IMS [SEC-IMS-42602-739]" mcc="426" mnc="02" apn="ims" type="ims" protocol="IP" roaming_protocol="IP" authtype="1" user_visible="false" />
+  <apn carrier="Ooredoo Qatar IMS [SEC-IMS-42701-740]" mcc="427" mnc="01" apn="IMS" type="ims" protocol="IPV6" roaming_protocol="IPV6" user_visible="false" />
+  <apn carrier="BATELCO IMS [SEC-IMS-42601-741]" mcc="426" mnc="01" apn="ims" type="ims" protocol="IP" roaming_protocol="IP" authtype="1" user_visible="false" />
+  <apn carrier="Vodafone Qatar ims [SEC-IMS-42702-742]" mcc="427" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="du ims [SEC-IMS-42403-743]" mcc="424" mnc="03" apn="ims" type="ims" protocol="IP" roaming_protocol="IP" user_visible="false" />
+  <apn carrier="Smart Smart IMS [SEC-IMS-51503-744]" mcc="515" mnc="03" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />
+  <apn carrier="DITO IMS [SEC-IMS-51566-745]" mcc="515" mnc="66" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" />

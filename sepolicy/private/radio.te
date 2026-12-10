@@ -1,0 +1,1 @@
+allow radio sec_ims_service:service_manager find;

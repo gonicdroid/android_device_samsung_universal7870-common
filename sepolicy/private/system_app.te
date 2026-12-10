@@ -1,0 +1,6 @@
+add_service(system_app, sec_ims_service)
+allow system_app imsd_socket:sock_file write;
+allow system_app imsd:unix_stream_socket connectto;
+get_prop(system_app, net_dns_prop)
+allow system_app proc_net:file r_file_perms;
+dontaudit system_app system_data_file:file { append open };

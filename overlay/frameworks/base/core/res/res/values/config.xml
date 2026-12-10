@@ -268,4 +268,9 @@
          1 (Home) + 64 (Volume rocker) = 65 -->
     <integer name="config_deviceHardwareWakeKeys">65</integer>
 
+    <!-- IMS / VoLTE configuration -->
+    <bool name="config_device_volte_available">true</bool>
+    <bool name="config_dynamic_bind_ims">true</bool>
+    <string name="config_ims_package" translatable="false">com.sec.imsservice</string>
+
 </resources>
