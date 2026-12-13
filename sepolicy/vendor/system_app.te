@@ -20,3 +20,6 @@ dontaudit system_app {
     apex_service
     system_suspend_control_service
 }:service_manager find;
+
+# Allow imsservice (system_app) to read vendor RIL config properties
+get_prop(system_app, secril_config_prop)
