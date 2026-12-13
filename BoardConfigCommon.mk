@@ -196,6 +196,7 @@ BOARD_HAVE_BCM_FM := true
 # Shims
 TARGET_LD_SHIM_LIBS += \
     /vendor/lib/libsec-ril.so|libsecril_shim.so \
-    /vendor/lib/libsec-ril-dsds.so|libsecril_shim.so
+    /vendor/lib/libsec-ril-dsds.so|libsecril_shim.so \
+    /system/lib/libsec-ims.so|libsecims_shim.so
 
 
