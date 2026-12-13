@@ -82,7 +82,8 @@ PRODUCT_PACKAGES += \
     libgui_vendor \
     libcsc \
     libhwjpeg \
-    libsecril_shim
+    libsecril_shim \
+    libsecims_shim
 
 # ConfigStore
 PRODUCT_PACKAGES += \

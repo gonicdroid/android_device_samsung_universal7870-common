@@ -18,3 +18,4 @@ SHIM_PATH := $(call my-dir)
 
 include $(SHIM_PATH)/libexynoscamera/Android.mk
 include $(SHIM_PATH)/libsecril/Android.mk
+include $(SHIM_PATH)/libsecims/Android.mk

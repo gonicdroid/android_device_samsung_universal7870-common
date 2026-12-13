@@ -11,4 +11,4 @@ type tee_prop, property_type, vendor_property_type;
 type sswap_prop, property_type, vendor_property_type;
 
 # secril_config
-type secril_config_prop, property_type, vendor_property_type;
+vendor_public_prop(secril_config_prop)
