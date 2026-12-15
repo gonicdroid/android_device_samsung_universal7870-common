@@ -23,3 +23,7 @@ allow kernel self:capability sys_module;
 
 allow kernel sysfs_input:dir search;
 allow kernel sysfs_input:file r_file_perms;
+
+# kdevtmpfs attempts to manage loop/dm nodes in devtmpfs (handled by ueventd; neverallowed by coredomain.te)
+dontaudit kernel device:dir { add_name remove_name write };
+dontaudit kernel device:blk_file { create getattr setattr unlink };

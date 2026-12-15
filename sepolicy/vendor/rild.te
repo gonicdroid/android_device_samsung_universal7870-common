@@ -11,6 +11,7 @@ allow rild hal_audio_default:dir search;
 allow rild hal_audio_default:file r_file_perms;
 dontaudit rild default_prop:file r_file_perms;
 dontaudit rild radio_core_data_file:dir search;
+allow rild radio_core_data_file:file r_file_perms;
 
 
 

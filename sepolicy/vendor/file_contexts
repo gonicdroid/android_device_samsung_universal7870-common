@@ -36,7 +36,9 @@
 #/dev/block/platform/13540000.dwmmc0/by-name/EFS u:object_r:efs_block_device:s0
 #/dev/block/platform/13540000.dwmmc0/by-name/CPEFS   u:object_r:sec_efs_file:s0
 /dev/block/platform/13540000.dwmmc0/by-name/RADIO u:object_r:radio_block_device:s0
+/dev/block/platform/13540000.dwmmc0/by-name/OTA u:object_r:misc_block_device:s0
 /dev/block/mmcblk0p14        u:object_r:radio_block_device:s0
+/dev/block/mmcblk0p12        u:object_r:misc_block_device:s0
 
 /dev/rfkill                  u:object_r:rfkill_device:s0
 
@@ -228,6 +230,7 @@
 /(vendor|system/vendor)/bin/hw/android\.hardware\.drm@[0-9]\.[0-9]-service\.widevine    u:object_r:hal_drm_widevine_exec:s0
 
 /(vendor|system/vendor)/bin/hw/android\.hardware\.light(-service\.samsung|@2\.0-service(\.samsung)?)        u:object_r:hal_light_default_exec:s0
+/(vendor|system/vendor)/bin/hw/android\.hardware\.health-service\.samsung                 u:object_r:hal_health_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.biometrics\.fingerprint@2\.3-service\.samsung u:object_r:hal_fingerprint_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.power.*                 u:object_r:hal_power_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.vibrator.*              u:object_r:hal_vibrator_default_exec:s0

@@ -23,3 +23,6 @@ dontaudit system_app {
 
 # Allow imsservice (system_app) to read vendor RIL config properties
 get_prop(system_app, secril_config_prop)
+
+# Suppress Samsung IMS debug log access on /data/log/imscr
+dontaudit system_app system_data_root_file:file { append getattr };

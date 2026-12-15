@@ -18,6 +18,7 @@ allow hal_gnss_default sec_gnss_hwservice:hwservice_manager find;
 
 # Sensor service
 allow hal_gnss_default fwk_sensor_hwservice:hwservice_manager find;
+allow hal_gnss_default fwk_sensor_service:service_manager find;
 
 # Vendor binder
 vndbinder_use(hal_gnss_default)
