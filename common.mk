@@ -432,5 +432,5 @@ PRODUCT_PROPERTY_OVERRIDES += \
     wifi.direct.interface=p2p-dev-wlan0
 
 # Do not update the recovery image
-PRODUCT_PROPERTY_OVERRIDES += \
+PRODUCT_SYSTEM_PROPERTIES += \
     persist.vendor.recovery_update=false
