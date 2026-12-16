@@ -389,7 +389,7 @@ PRODUCT_PROPERTY_OVERRIDES += \
 
 # Fix echo in calls
 PRODUCT_PROPERTY_OVERRIDES += \
-    audio_hal.disable_two_mic=true
+    ro.vendor.audio_hal.disable_two_mic=true
 
 # Bluetooth
 PRODUCT_PROPERTY_OVERRIDES += \
