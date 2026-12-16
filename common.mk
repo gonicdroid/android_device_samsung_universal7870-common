@@ -330,12 +330,14 @@ PRODUCT_CHARACTERISTICS := default
 DEVICE_PACKAGE_OVERLAYS += $(COMMON_PATH)/overlay
 
 # BPF
-PRODUCT_PROPERTY_OVERRIDES += \
+PRODUCT_SYSTEM_PROPERTIES += \
     ro.kernel.ebpf.supported=false
 
 # LMKD
 PRODUCT_PROPERTY_OVERRIDES += \
-    ro.lmk.use_minfree_levels=true \
+    ro.lmk.use_minfree_levels=true
+
+PRODUCT_SYSTEM_PROPERTIES += \
     ro.lmk.use_psi=false
 
 # IORAP
@@ -347,7 +349,7 @@ PRODUCT_PROPERTY_OVERRIDES += \
     ro.apex.updatable=false
 
 # Networking
-PRODUCT_PROPERTY_OVERRIDES += \
+PRODUCT_SYSTEM_PROPERTIES += \
     net.dns1=8.8.8.8 \
     net.dns2=8.8.4.4
 
@@ -398,12 +400,14 @@ PRODUCT_PROPERTY_OVERRIDES += \
     exynos.ril.nvpath=/efs/ \
     vendor.sec.rild.libpath=/vendor/lib/libsec-ril.so \
     vendor.sec.rild.libpath2=/vendor/lib/libsec-ril-dsds.so \
-    persist.radio.sib16_support=1 \
-    persist.dbg.ims_volte_enable=1 \
     persist.dbg.volte_avail_ovr=1 \
     ro.telephony.default_network=9 \
     ro.vendor.radio.default_network=9 \
     ro.carrier=unknown
+
+PRODUCT_SYSTEM_PROPERTIES += \
+    persist.radio.sib16_support=1 \
+    persist.dbg.ims_volte_enable=1
 
 # SurfaceFlinger
 PRODUCT_PROPERTY_OVERRIDES += \
