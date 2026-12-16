@@ -24,6 +24,14 @@ persist.ril.interfaceconf.failed u:object_r:secril_config_prop:s0
 mdc.                       u:object_r:secril_config_prop:s0
 persist.sys.omc_           u:object_r:secril_config_prop:s0
 ro.product_ship            u:object_r:secril_config_prop:s0
+ro.multisim.simslotcount   u:object_r:secril_config_prop:s0
+rild.libargs               u:object_r:secril_config_prop:s0
+rild.libpath               u:object_r:secril_config_prop:s0
+exynos.ril.                u:object_r:secril_config_prop:s0
 
 # sswap
 persist.sys.swapoff     u:object_r:sswap_prop:s0
+
+# graphics / wfd
+ro.exynos.vendor.wfdsupport u:object_r:vendor_default_prop:s0
+ro.hdcp2.rx                 u:object_r:vendor_default_prop:s0
