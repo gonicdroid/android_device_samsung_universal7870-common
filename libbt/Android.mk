@@ -1,6 +1,6 @@
 LOCAL_PATH := $(call my-dir)
 
-ifneq ($(filter j7xelte j7velte on7xelte, $(TARGET_DEVICE)),)
+ifneq ($(filter j7xelte j7velte on7xelte on7xreflte, $(TARGET_DEVICE)),)
 
 include $(CLEAR_VARS)
 

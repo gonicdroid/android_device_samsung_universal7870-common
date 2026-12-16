@@ -183,6 +183,51 @@ void vendor_load_properties()
                           "samsung/on7xeltezt/on7xelte:7.0/NRD90M/G610YZTU2BRK1:user/release-keys");
         property_override("ro.boot.camera.front_flash", "false", true);
         property_override("ro.boot.led_notification", "true", true);
+    } else if (bootloader.find("G611FF") == 0) {
+        /* SM-G611FF */
+        set_variant_props("SM-G611FF", "on7xreflteins", "on7xreflteins",
+                          "on7xreflteins-user 9 PPR1.180610.011 G611FFDDS5CUI1 release-keys",
+                          "samsung/on7xreflteins/on7xreflteins:9/PPR1.180610.011/G611FFDDS5CUI1:user/release-keys");
+        property_override("ro.boot.camera.front_flash", "false", true);
+        property_override("ro.boot.led_notification", "true", true);
+    } else if (bootloader.find("G611F") == 0) {
+        /* SM-G611F */
+        set_variant_props("SM-G611F", "on7xreflte", "on7xrefltedd",
+                          "on7xrefltedd-user 9 PPR1.180610.011 G611FXXS3CTL1 release-keys",
+                          "samsung/on7xrefltedd/on7xreflte:9/PPR1.180610.011/G611FXXS3CTL1:user/release-keys");
+        property_override("ro.boot.camera.front_flash", "false", true);
+        property_override("ro.boot.led_notification", "true", true);
+    } else if (bootloader.find("G611MT") == 0) {
+        /* SM-G611MT */
+        set_variant_props("SM-G611MT", "on7xreflte", "on7xrefltedtvvj",
+                          "on7xrefltedtvvj-user 9 PPR1.180610.011 G611MTVJS8CUG1 release-keys",
+                          "samsung/on7xrefltedtvvj/on7xreflte:9/PPR1.180610.011/G611MTVJS8CUG1:user/release-keys");
+    } else if (bootloader.find("G611M") == 0) {
+        /* SM-G611M */
+        set_variant_props("SM-G611M", "on7xreflte", "on7xreflteub",
+                          "on7xreflteub-user 9 PPR1.180610.011 G611MUBSACUG1 release-keys",
+                          "samsung/on7xreflteub/on7xreflte:9/PPR1.180610.011/G611MUBSACUG1:user/release-keys");
+    } else if (bootloader.find("G611K") == 0) {
+        /* SM-G611K */
+        set_variant_props("SM-G611K", "on7xrefltektt", "on7xrefltektt",
+                          "on7xrefltektt-user 9 PPR1.180610.011 G611KKKU3CUD2 release-keys",
+                          "samsung/on7xrefltektt/on7xrefltektt:9/PPR1.180610.011/G611KKKU3CUD2:user/release-keys");
+        property_override("ro.boot.camera.front_flash", "false", true);
+        property_override("ro.boot.led_notification", "true", true);
+    } else if (bootloader.find("G611L") == 0) {
+        /* SM-G611L */
+        set_variant_props("SM-G611L", "on7xrefltelgt", "on7xrefltelgt",
+                          "on7xrefltelgt-user 9 PPR1.180610.011 G611LKLU3CUD2 release-keys",
+                          "samsung/on7xrefltelgt/on7xrefltelgt:9/PPR1.180610.011/G611LKLU3CUD2:user/release-keys");
+        property_override("ro.boot.camera.front_flash", "false", true);
+        property_override("ro.boot.led_notification", "true", true);
+    } else if (bootloader.find("G611S") == 0) {
+        /* SM-G611S */
+        set_variant_props("SM-G611S", "on7xreflteskt", "on7xreflteskt",
+                          "on7xreflteskt-user 9 PPR1.180610.011 G611SKSU3CUD2 release-keys",
+                          "samsung/on7xreflteskt/on7xreflteskt:9/PPR1.180610.011/G611SKSU3CUD2:user/release-keys");
+        property_override("ro.boot.camera.front_flash", "false", true);
+        property_override("ro.boot.led_notification", "true", true);
     } else {
         /* J710F if not found */
         set_variant_props("SM-J710F", "j7xelte", "j7xeltexx",
