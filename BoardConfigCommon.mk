@@ -95,7 +95,6 @@ else
     KERNEL_TOOLCHAIN := $(shell pwd)/prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9/bin
     TARGET_KERNEL_CROSS_COMPILE_PREFIX := aarch64-linux-android-
 endif
-TARGET_USES_64_BIT_BINDER := true
 
 # LIBHWJPEG
 TARGET_USES_UNIVERSAL_LIBHWJPEG := true
