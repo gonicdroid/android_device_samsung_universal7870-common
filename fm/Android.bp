@@ -24,27 +24,19 @@ cc_binary {
     vendor: true,
 }
 
-cc_library_shared {
-    name: "libfmjni",
-
+filegroup {
+    name: "libfmjni-slsi-srcs",
     srcs: [
         "fmr_brcm.cpp",
         "fmr_core.cpp",
         "fmr_err.cpp",
         "libfm_jni.cpp",
     ],
+}
 
-    header_libs: ["jni_headers"],
-
-    shared_libs: [
-        "libcutils",
-        "libdl",
-        "liblog",
-        "libmedia",
-        "libnativehelper",
-    ],
-
-    required: ["libfmcust"],
+cc_library_headers {
+    name: "libfmjni-slsi-headers",
+    export_include_dirs: ["."],
 }
 
 cc_library_shared {
