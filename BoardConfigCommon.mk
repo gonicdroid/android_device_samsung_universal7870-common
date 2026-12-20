@@ -189,5 +189,6 @@ BOARD_USE_SAMSUNG_AUDIO := true
 
 # FM Radio
 BOARD_HAVE_BCM_FM := true
+$(call soong_config_set,libfmjni,vendor,slsi)
 
 
