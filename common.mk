@@ -128,7 +128,6 @@ PRODUCT_PACKAGES += \
 
 # Media / OMX 
 PRODUCT_PACKAGES += \
-    android.hardware.media.omx@1.0-impl \
     android.hardware.media.omx@1.0-service \
     libExynosOMX_Core \
     libExynosOMX_Resourcemanager \
@@ -193,7 +192,7 @@ PRODUCT_PACKAGES += \
     android.hardware.thermal@2.0-service.samsung
 
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/configs/thermal_info_config.json:$(TARGET_COPY_OUT_VENDOR)/etc/thermal_info_config.json
+    $(COMMON_PATH)/configs/thermal_info_config.json:$(TARGET_COPY_OUT_VENDOR)/etc/thermal_info_config.json
 
 # Touch
 PRODUCT_PACKAGES += \
@@ -319,8 +318,7 @@ PRODUCT_PACKAGES += \
 
 # Offmode charger
 PRODUCT_PACKAGES += \
-    charger_res_images \
-    lineage_charger_res_image
+    charger_res_images
 
 # -----------------------------------------------------------
 # 6. Device Overrides
