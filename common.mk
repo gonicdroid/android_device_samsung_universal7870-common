@@ -35,9 +35,6 @@ PRODUCT_SOONG_NAMESPACES += \
 # -----------------------------------------------------------
 # 2. VINTF (Project Treble Manifests)
 # -----------------------------------------------------------
-DEVICE_MANIFEST_FILE += $(COMMON_PATH)/manifest.xml
-DEVICE_MATRIX_FILE += $(COMMON_PATH)/compatibility_matrix.xml
-
 PRODUCT_PACKAGES += \
     framework_compatibility_matrix.legacy.xml
 
