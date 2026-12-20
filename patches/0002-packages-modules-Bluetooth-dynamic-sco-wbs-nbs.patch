@@ -1,59 +1,56 @@
 diff --git a/system/bta/ag/bta_ag_sco.cc b/system/bta/ag/bta_ag_sco.cc
-index 7105452..bbe4797 100644
+index 1c62678..0d3e6d2 100644
 --- a/system/bta/ag/bta_ag_sco.cc
 +++ b/system/bta/ag/bta_ag_sco.cc
-@@ -42,6 +42,7 @@
- #include "stack/btm/btm_sco.h"
- #include "stack/btm/btm_sco_hfp_hal.h"
- #include "stack/include/btm_api.h"
-+#include "stack/include/hcidefs.h"
- #include "stack/include/main_thread.h"
- #include "types/raw_address.h"
- 
-@@ -593,6 +594,26 @@ void bta_ag_create_pending_sco(tBTA_AG_SCB* p_scb, bool is_local) {
-   bta_ag_cb.sco.p_curr_scb = p_scb;
-   bta_ag_cb.sco.cur_idx = p_scb->sco_idx;
+@@ -564,6 +564,28 @@ void bta_ag_create_sco(tBTA_AG_SCB* p_scb, bool is_orig) {
+   hfp_hal_interface::set_codec_datapath(esco_codec);
+   hfp_hal_interface::update_esco_parameters(&params);
  
 +  /* Configure Broadcom controller PCM clock and codec dynamically */
-+  if (controller_get_interface()->get_bt_version()->manufacturer ==
++  if (bluetooth::shim::GetController()->GetLocalVersionInformation().manufacturer_name_ ==
 +      LMP_COMPID_BROADCOM) {
-+    if (esco_codec == UUID_CODEC_MSBC) {
++    if (esco_codec == tBTA_AG_UUID_CODEC::UUID_CODEC_MSBC) {
 +      uint8_t wbs_enable_cmd[] = {0x01, 0x02, 0x00};
 +      uint8_t i2spcm_cmd[] = {0x00, 0x00, 0x01, 0x02};
-+      BTM_VendorSpecificCommand(0x007E, sizeof(wbs_enable_cmd), wbs_enable_cmd,
-+                                NULL);
-+      BTM_VendorSpecificCommand(0x006D, sizeof(i2spcm_cmd), i2spcm_cmd, NULL);
++      get_btm_client_interface().vendor.BTM_VendorSpecificCommand(
++              0x007E, sizeof(wbs_enable_cmd), wbs_enable_cmd, nullptr);
++      get_btm_client_interface().vendor.BTM_VendorSpecificCommand(
++              0x006D, sizeof(i2spcm_cmd), i2spcm_cmd, nullptr);
 +      log::warn("Dynamic Broadcom SCO config: mSBC (16 kHz / 512 kHz clock)");
 +    } else {
 +      uint8_t wbs_disable_cmd[] = {0x00, 0x00, 0x00};
 +      uint8_t i2spcm_cmd[] = {0x00, 0x00, 0x00, 0x01};
-+      BTM_VendorSpecificCommand(0x007E, sizeof(wbs_disable_cmd),
-+                                wbs_disable_cmd, NULL);
-+      BTM_VendorSpecificCommand(0x006D, sizeof(i2spcm_cmd), i2spcm_cmd, NULL);
++      get_btm_client_interface().vendor.BTM_VendorSpecificCommand(
++              0x007E, sizeof(wbs_disable_cmd), wbs_disable_cmd, nullptr);
++      get_btm_client_interface().vendor.BTM_VendorSpecificCommand(
++              0x006D, sizeof(i2spcm_cmd), i2spcm_cmd, nullptr);
 +      log::warn("Dynamic Broadcom SCO config: CVSD (8 kHz / 256 kHz clock)");
 +    }
 +  }
 +
-   /* Local device requested SCO connection to peer */
-   if (is_local) {
-     if (esco_codec == UUID_CODEC_LC3) {
+   /* If initiating, setup parameters to start SCO/eSCO connection */
+   if (is_orig) {
+     bta_ag_cb.sco.is_local = true;
 diff --git a/system/btif/src/btif_hf.cc b/system/btif/src/btif_hf.cc
-index 6539d66..3e415c0 100644
+index 8edc70a..6813b27 100644
 --- a/system/btif/src/btif_hf.cc
 +++ b/system/btif/src/btif_hf.cc
-@@ -51,6 +51,7 @@
- #include "include/hardware/bluetooth_headset_interface.h"
+@@ -64,6 +64,7 @@
  #include "include/hardware/bt_hf.h"
  #include "internal_include/bt_target.h"
+ #include "os/logging/log_adapter.h"
 +#include "osi/include/properties.h"
  #include "stack/btm/btm_sco_hfp_hal.h"
  #include "stack/include/bt_uuid16.h"
- #include "stack/include/btm_api.h"
-@@ -650,6 +651,7 @@ static void btif_hf_upstreams_evt(uint16_t event, char* p_param) {
+ #include "stack/include/btm_client_interface.h"
+@@ -655,7 +656,9 @@ static void btif_hf_upstreams_evt(uint16_t event, char* p_param) {
+       if (hfp_hal_interface::get_swb_supported() && (p_data->val.num & BTM_SCO_CODEC_LC3)) {
          log::verbose("btif_hf override-Preferred Codec to LC3");
          BTA_AgSetCodec(btif_hf_cb[idx].handle, BTM_SCO_CODEC_LC3);
-       } else if (hfp_hal_interface::get_wbs_supported() &&
+-      } else if (hfp_hal_interface::get_wbs_supported() && (p_data->val.num & BTM_SCO_CODEC_MSBC)) {
++      } else if (hfp_hal_interface::get_wbs_supported() &&
 +                 !osi_property_get_bool("persist.bluetooth.force_nbs", false) &&
-                  (p_data->val.num & BTM_SCO_CODEC_MSBC)) {
++                 (p_data->val.num & BTM_SCO_CODEC_MSBC)) {
          log::verbose("btif_hf override-Preferred Codec to mSBC");
          BTA_AgSetCodec(btif_hf_cb[idx].handle, BTM_SCO_CODEC_MSBC);
+       } else {
