@@ -174,7 +174,8 @@ PRODUCT_COPY_FILES += \
     $(COMMON_PATH)/configs/powerhint.json:$(TARGET_COPY_OUT_VENDOR)/etc/powerhint.json
 
 PRODUCT_PROPERTY_OVERRIDES += \
-    vendor.powerhal.perf_profiles=3
+    vendor.powerhal.perf_profiles=3 \
+    vendor.powerhal.disp.idle_support=false
 
 # RIL
 PRODUCT_PACKAGES += \
@@ -442,7 +443,7 @@ PRODUCT_SYSTEM_PROPERTIES += \
 
 # SurfaceFlinger
 PRODUCT_PROPERTY_OVERRIDES += \
-    debug.sf.latch_unsignaled=1 \
+    debug.sf.auto_latch_unsignaled=1 \
     debug.sf.enable_hwc_vds=0 \
     debug.sf.enable_transaction_tracing=false \
     ro.surface_flinger.max_frame_buffer_acquired_buffers=3 
