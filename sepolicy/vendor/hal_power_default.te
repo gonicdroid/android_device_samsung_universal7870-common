@@ -24,3 +24,6 @@ vndbinder_use(hal_power_default)
 
 # Power HAL properties
 set_prop(hal_power_default, vendor_powerhal_prop)
+
+# Allow setting process priority / resource limits
+allow hal_power_default self:capability sys_resource;

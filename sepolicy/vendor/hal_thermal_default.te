@@ -4,3 +4,6 @@ r_dir_file(hal_thermal_default, sysfs_batteryinfo)
 r_dir_file(hal_thermal_default, sysfs)
 
 allow hal_thermal_default self:netlink_kobject_uevent_socket create_socket_perms_no_ioctl;
+
+hal_client_domain(hal_thermal_default, hal_power)
+get_prop(hal_thermal_default, boot_status_prop)

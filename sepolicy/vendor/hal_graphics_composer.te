@@ -17,3 +17,6 @@ add_hwservice(hal_graphics_composer_default, exynos_hwc_hwservice)
 allow hal_graphics_composer_default exynos_hwc_hwservice:hwservice_manager find;
 add_service(hal_graphics_composer_default, vendor_surfaceflinger_vndservice)
 
+# Ignore AIDL graphics allocator probing (device uses HIDL 2.0 allocator)
+dontaudit hal_graphics_composer_default hal_graphics_allocator_service:service_manager find;
+
