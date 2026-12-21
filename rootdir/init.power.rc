@@ -56,18 +56,20 @@ on boot
 
     write /sys/devices/system/cpu/cpu0/cpufreq/interactive/above_hispeed_delay "19000"
     write /sys/devices/system/cpu/cpu0/cpufreq/interactive/boostpulse_duration 40000
-    write /sys/devices/system/cpu/cpu0/cpufreq/interactive/go_hispeed_load 80
+    write /sys/devices/system/cpu/cpu0/cpufreq/interactive/go_hispeed_load 75
     write /sys/devices/system/cpu/cpu0/cpufreq/interactive/hispeed_freq 1248000
+    write /sys/devices/system/cpu/cpu0/cpufreq/interactive/io_is_busy 1
     write /sys/devices/system/cpu/cpu0/cpufreq/interactive/min_sample_time 40000
-    write /sys/devices/system/cpu/cpu0/cpufreq/interactive/target_loads 75
+    write /sys/devices/system/cpu/cpu0/cpufreq/interactive/target_loads 70
     write /sys/devices/system/cpu/cpu0/cpufreq/interactive/timer_slack 20000
 
     write /sys/devices/system/cpu/cpu4/cpufreq/interactive/above_hispeed_delay "19000"
     write /sys/devices/system/cpu/cpu4/cpufreq/interactive/boostpulse_duration 40000
-    write /sys/devices/system/cpu/cpu4/cpufreq/interactive/go_hispeed_load 80
+    write /sys/devices/system/cpu/cpu4/cpufreq/interactive/go_hispeed_load 75
     write /sys/devices/system/cpu/cpu4/cpufreq/interactive/hispeed_freq 1248000
+    write /sys/devices/system/cpu/cpu4/cpufreq/interactive/io_is_busy 1
     write /sys/devices/system/cpu/cpu4/cpufreq/interactive/min_sample_time 40000
-    write /sys/devices/system/cpu/cpu4/cpufreq/interactive/target_loads 75
+    write /sys/devices/system/cpu/cpu4/cpufreq/interactive/target_loads 70
     write /sys/devices/system/cpu/cpu4/cpufreq/interactive/timer_slack 20000
 
     # Start Samsung AIDL Thermal HAL
