@@ -224,16 +224,15 @@ diff --git a/bluetooth/1.0/default/vendor_interface.h b/bluetooth/1.0/default/ve
 index 1d69040..fd4f024 100644
 --- a/bluetooth/1.0/default/vendor_interface.h
 +++ b/bluetooth/1.0/default/vendor_interface.h
-@@ -18,6 +18,9 @@
- 
+@@ -19,6 +19,8 @@
  #include <hidl/HidlSupport.h>
  
+ #include <functional>
 +#include <mutex>
 +#include <thread>
-+
+ 
  #include "async_fd_watcher.h"
  #include "bt_vendor_lib.h"
- #include "hci_protocol.h"
 @@ -58,6 +61,10 @@ class VendorInterface {
  
    void HandleIncomingEvent(const hidl_vec<uint8_t>& hci_packet);
