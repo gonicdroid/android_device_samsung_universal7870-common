@@ -89,6 +89,7 @@ PRODUCT_PACKAGES += \
 
 # VNDK / HIDL Compat
 PRODUCT_PACKAGES += \
+    libcrypto-v33 \
     libhidltransport \
     libhidltransport.vendor \
     libhwbinder \
@@ -220,7 +221,7 @@ PRODUCT_COPY_FILES += \
 
 # Touch
 PRODUCT_PACKAGES += \
-    vendor.lineage.touch@1.0-service.samsung
+    vendor.lineage.touch-service.samsung
 
 # Vibrator
 PRODUCT_PACKAGES += \

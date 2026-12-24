@@ -25,6 +25,7 @@ LOCAL_CFLAGS += \
         -Wno-unused-function \
         -Wno-unused-parameter \
         -Wno-unused-variable \
+        -Wno-unused-but-set-variable
 
 LOCAL_SRC_FILES := \
         src/bt_vendor_brcm.c \
