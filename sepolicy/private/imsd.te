@@ -8,3 +8,4 @@ allow imsd self:capability { setuid net_admin net_raw };
 dontaudit imsd self:capability dac_override;
 allow imsd self:key_socket create_socket_perms_no_ioctl;
 allow imsd kernel:system module_request;
+get_prop(imsd, vendor_public_property_type)

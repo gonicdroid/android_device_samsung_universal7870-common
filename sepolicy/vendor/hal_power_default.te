@@ -27,3 +27,7 @@ set_prop(hal_power_default, vendor_powerhal_prop)
 
 # Allow setting process priority / resource limits
 allow hal_power_default self:capability sys_resource;
+
+# Thermal and Stats AIDL services
+hal_client_domain(hal_power_default, hal_thermal)
+allow hal_power_default fwk_stats_service:service_manager find;
