@@ -414,7 +414,6 @@ PRODUCT_PROPERTY_OVERRIDES += \
     debug.hwc.otf=1 \
     debug.hwc.winupdate=1 \
     debug.hwc.nodirtyregion=0 \
-    debug.sf.disable_backpressure=1 \
     ro.hardware.egl=mali \
     ro.surface_flinger.supports_background_blur=0
 
