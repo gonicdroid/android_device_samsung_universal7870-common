@@ -42,6 +42,12 @@ static const uint8_t default_pins[FM_PIN_PAYLOAD_LEN] = {
     0x05, 0xf9, 0xf8, 0xf8, 0xf8,
 };
 
+/* Broadcom BCM4343x Bluetooth SCO PCM pinmux (restored when FM powers down
+ * while sharing the combo chip with Bluetooth over @bt_fm_hci). */
+static const uint8_t bt_pcm_pins[FM_PIN_PAYLOAD_LEN] = {
+    0x01, 0xb9, 0xb8, 0xb9, 0xb9,
+};
+
 struct fmd_state {
     struct fm_bt_proxy *proxy;
     struct fm_uart *uart;
@@ -180,8 +186,11 @@ static void fm_power_down(void)
 {
     if (!fmd.powered)
         return;
-    if (fmd.tp)
+    if (fmd.tp) {
         fm_disable(fmd.tp);
+        if (fmd.proxy)
+            fm_set_pins(fmd.tp, bt_pcm_pins);
+    }
     fm_drop_transport(0);
     fmd.powered = 0;
     fmd.tuned = 0;
@@ -219,6 +228,8 @@ static int fm_power_up(void)
 
     if (fm_apply_state(fmd.tp) < 0) {
         fm_disable(fmd.tp);
+        if (fmd.proxy)
+            fm_set_pins(fmd.tp, bt_pcm_pins);
         fm_drop_transport(0);
         return -EIO;
     }
