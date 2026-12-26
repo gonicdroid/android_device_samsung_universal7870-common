@@ -456,3 +456,7 @@ PRODUCT_PROPERTY_OVERRIDES += \
 # Do not update the recovery image
 PRODUCT_SYSTEM_PROPERTIES += \
     persist.vendor.recovery_update=false
+
+# Pre-optimize Settings to speed (AOT) at build time
+PRODUCT_DEXPREOPT_SPEED_APPS += \
+    Settings
