@@ -6,6 +6,7 @@
 
 package org.lineageos.samsungtorch;
 
+import android.app.PendingIntent;
 import android.content.Intent;
 import android.service.quicksettings.Tile;
 import android.service.quicksettings.TileService;
@@ -45,7 +46,9 @@ public class TorchTileService extends TileService implements TorchController.Sta
         } else {
             Intent intent = new Intent(this, TorchDialogActivity.class);
             intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
-            startActivityAndCollapse(intent);
+            PendingIntent pendingIntent = PendingIntent.getActivity(
+                    this, 0, intent, PendingIntent.FLAG_IMMUTABLE);
+            startActivityAndCollapse(pendingIntent);
         }
     }
 
