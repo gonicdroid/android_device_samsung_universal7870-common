@@ -1,0 +1,150 @@
+diff --git a/services/core/java/com/android/server/power/PowerManagerService.java b/services/core/java/com/android/server/power/PowerManagerService.java
+index ff600c7d0..82d181229 100644
+--- a/services/core/java/com/android/server/power/PowerManagerService.java
++++ b/services/core/java/com/android/server/power/PowerManagerService.java
+@@ -380,6 +380,7 @@ public final class PowerManagerService extends SystemService
+     private float mKeyboardBrightness;
+ 
+     private boolean mButtonLightOnKeypressOnly;
++    private boolean mForceNavbar;
+ 
+     @Nullable
+     private WindowManagerInternal mWindowManagerInternal;
+@@ -1621,6 +1622,9 @@ public final class PowerManagerService extends SystemService
+         resolver.registerContentObserver(LineageSettings.Secure.getUriFor(
+                 LineageSettings.Secure.KEYBOARD_BRIGHTNESS),
+                 false, mSettingsObserver, UserHandle.USER_ALL);
++        resolver.registerContentObserver(LineageSettings.System.getUriFor(
++                LineageSettings.System.FORCE_SHOW_NAVBAR),
++                false, mSettingsObserver, UserHandle.USER_ALL);
+ 
+         // Register for broadcasts from other components of the system.
+         IntentFilter filter = new IntentFilter();
+@@ -1767,6 +1771,9 @@ public final class PowerManagerService extends SystemService
+         mKeyboardBrightness = LineageSettings.Secure.getFloatForUser(resolver,
+                 LineageSettings.Secure.KEYBOARD_BRIGHTNESS, mKeyboardBrightnessDefault,
+                 UserHandle.USER_CURRENT);
++        mForceNavbar = LineageSettings.System.getIntForUser(resolver,
++                LineageSettings.System.FORCE_SHOW_NAVBAR,
++                0, UserHandle.USER_CURRENT) == 1;
+ 
+         mDirty |= DIRTY_SETTINGS;
+     }
+@@ -3314,15 +3321,17 @@ public final class PowerManagerService extends SystemService
+                         if (wakefulness == WAKEFULNESS_AWAKE) {
+                             if (mButtonsLight != null) {
+                                 float buttonBrightness = BRIGHTNESS_OFF_FLOAT;
+-                                if (isValidBrightness(
+-                                        mButtonBrightnessOverrideFromWindowManager)) {
+-                                    if (mButtonBrightnessOverrideFromWindowManager >
+-                                            PowerManager.BRIGHTNESS_MIN) {
+-                                        buttonBrightness =
+-                                                mButtonBrightnessOverrideFromWindowManager;
++                                if (!mForceNavbar) {
++                                    if (isValidBrightness(
++                                            mButtonBrightnessOverrideFromWindowManager)) {
++                                        if (mButtonBrightnessOverrideFromWindowManager >
++                                                PowerManager.BRIGHTNESS_MIN) {
++                                            buttonBrightness =
++                                                    mButtonBrightnessOverrideFromWindowManager;
++                                        }
++                                    } else if (isValidButtonBrightness(mButtonBrightness)) {
++                                        buttonBrightness = mButtonBrightness;
+                                     }
+-                                } else if (isValidButtonBrightness(mButtonBrightness)) {
+-                                    buttonBrightness = mButtonBrightness;
+                                 }
+ 
+                                 if (!mButtonLightOnKeypressOnly) {
+diff --git a/services/core/java/com/android/server/wm/DisplayPolicy.java b/services/core/java/com/android/server/wm/DisplayPolicy.java
+index b05de11ff..ab2e946eb 100644
+--- a/services/core/java/com/android/server/wm/DisplayPolicy.java
++++ b/services/core/java/com/android/server/wm/DisplayPolicy.java
+@@ -85,10 +85,12 @@ import android.app.ActivityThread;
+ import android.app.LoadedApk;
+ import android.app.ResourcesManager;
+ import android.app.WindowConfiguration;
++import android.content.ContentResolver;
+ import android.content.Context;
+ import android.content.Intent;
+ import android.content.res.Configuration;
+ import android.content.res.Resources;
++import android.database.ContentObserver;
+ import android.graphics.Insets;
+ import android.graphics.PixelFormat;
+ import android.graphics.Rect;
+@@ -149,6 +151,8 @@ import com.android.server.statusbar.StatusBarManagerInternal;
+ import com.android.server.wallpaper.WallpaperManagerInternal;
+ import com.android.wm.shell.Flags;
+ 
++import lineageos.providers.LineageSettings;
++
+ import java.io.PrintWriter;
+ import java.util.ArrayList;
+ import java.util.Arrays;
+@@ -252,6 +256,7 @@ public class DisplayPolicy {
+ 
+     private volatile boolean mHasStatusBar;
+     private volatile boolean mHasNavigationBar;
++    private volatile boolean mForceNavbar;
+     // Can the navigation bar ever move to the side?
+     private volatile boolean mNavigationBarCanMove;
+     private volatile boolean mNavigationBarAlwaysShowOnSideGesture;
+@@ -412,6 +417,25 @@ public class DisplayPolicy {
+ 
+     private final ForceShowNavBarSettingsObserver mForceShowNavBarSettingsObserver;
+     private boolean mForceShowNavigationBarEnabled;
++    private SettingsObserver mSettingsObserver;
++
++    private class SettingsObserver extends ContentObserver {
++        public SettingsObserver(Handler handler) {
++            super(handler);
++
++            ContentResolver resolver = mContext.getContentResolver();
++            resolver.registerContentObserver(LineageSettings.System.getUriFor(
++                    LineageSettings.System.FORCE_SHOW_NAVBAR), false, this,
++                    UserHandle.USER_ALL);
++
++            updateSettings();
++        }
++
++        @Override
++        public void onChange(boolean selfChange) {
++            updateSettings();
++        }
++    }
+ 
+     private class PolicyHandler extends Handler {
+ 
+@@ -686,6 +710,7 @@ public class DisplayPolicy {
+             } else if ("0".equals(navBarOverride)) {
+                 mHasNavigationBar = true;
+             }
++            mSettingsObserver = new SettingsObserver(mHandler);
+         } else {
+             mHasStatusBar = false;
+             mHasNavigationBar = mDisplayContent.isSystemDecorationsSupported();
+@@ -732,6 +757,14 @@ public class DisplayPolicy {
+         }
+     }
+ 
++    public void updateSettings() {
++        ContentResolver resolver = mContext.getContentResolver();
++
++        mForceNavbar = LineageSettings.System.getIntForUser(resolver,
++                LineageSettings.System.FORCE_SHOW_NAVBAR, 0,
++                UserHandle.USER_CURRENT) == 1;
++    }
++
+     private int getDisplayId() {
+         return mDisplayContent.getDisplayId();
+     }
+@@ -780,7 +813,7 @@ public class DisplayPolicy {
+     }
+ 
+     public boolean hasNavigationBar() {
+-        return mHasNavigationBar;
++        return mHasNavigationBar || mForceNavbar;
+     }
+ 
+     void updateHasNavigationBarIfNeeded() {
