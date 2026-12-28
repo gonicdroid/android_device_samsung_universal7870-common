@@ -1,3 +1,108 @@
+diff --git a/packages/SystemUI/src/com/android/systemui/navigationbar/NavigationBarControllerImpl.java b/packages/SystemUI/src/com/android/systemui/navigationbar/NavigationBarControllerImpl.java
+index 3864f18fa..889b2c09d 100644
+--- a/packages/SystemUI/src/com/android/systemui/navigationbar/NavigationBarControllerImpl.java
++++ b/packages/SystemUI/src/com/android/systemui/navigationbar/NavigationBarControllerImpl.java
+@@ -20,14 +20,18 @@ import static com.android.systemui.navigationbar.gestural.EdgeBackGestureHandler
+ import static com.android.systemui.shared.recents.utilities.Utilities.isLargeScreen;
+ import static com.android.wm.shell.Flags.enableTaskbarOnPhones;
+ 
++import android.content.ContentResolver;
+ import android.content.Context;
+ import android.content.pm.ActivityInfo;
+ import android.content.res.Configuration;
++import android.database.ContentObserver;
+ import android.hardware.devicestate.DeviceStateManager;
+ import android.hardware.display.DisplayManager;
+ import android.os.Bundle;
+ import android.os.RemoteException;
++import android.os.SystemProperties;
+ import android.os.Trace;
++import android.os.UserHandle;
+ import android.util.Log;
+ import android.util.SparseArray;
+ import android.util.SparseBooleanArray;
+@@ -71,6 +75,8 @@ import dalvik.annotation.optimization.NeverCompile;
+ 
+ import kotlinx.coroutines.CoroutineDispatcher;
+ 
++import lineageos.providers.LineageSettings;
++
+ import java.io.PrintWriter;
+ import java.util.Optional;
+ import java.util.concurrent.Executor;
+@@ -93,6 +99,7 @@ public class NavigationBarControllerImpl implements
+     private final DisplayManager mDisplayManager;
+     private final TaskbarDelegate mTaskbarDelegate;
+     private final NavBarHelper mNavBarHelper;
++    private final LauncherProxyService mLauncherProxyService;
+     private int mNavMode;
+     /**
+      * Indicates whether the active display is a large screen, e.g. tablets, foldable devices in
+@@ -155,6 +162,7 @@ public class NavigationBarControllerImpl implements
+         mNavMode = navigationModeController.addListener(this);
+         mNavBarHelper = navBarHelper;
+         mTaskbarDelegate = taskbarDelegate;
++        mLauncherProxyService = launcherProxyService;
+         mTaskbarDelegate.setDependencies(commandQueue, launcherProxyService,
+                 navBarHelper, navigationModeController, sysUiFlagsContainer,
+                 dumpManager, autoHideControllerStore.forDisplay(mContext.getDisplayId()),
+@@ -162,6 +170,19 @@ public class NavigationBarControllerImpl implements
+                 taskStackChangeListeners, displayTracker);
+         mIsLargeScreen = isLargeScreen(mContext);
+         mIsPhone = determineIfPhone(mContext, deviceStateManager);
++        final ContentResolver resolver = mContext.getContentResolver();
++        if (resolver != null) {
++            resolver.registerContentObserver(
++                    LineageSettings.System.getUriFor(LineageSettings.System.FORCE_SHOW_NAVBAR),
++                    false,
++                    new ContentObserver(null) {
++                        @Override
++                        public void onChange(boolean selfChange) {
++                            mExecutor.execute(() -> onForceShowNavbarChanged());
++                        }
++                    },
++                    UserHandle.USER_ALL);
++        }
+         dumpManager.registerDumpable(this);
+     }
+ 
+@@ -255,6 +276,36 @@ public class NavigationBarControllerImpl implements
+         }
+     }
+ 
++    private void onForceShowNavbarChanged() {
++        final int displayId = mDisplayTracker.getDefaultDisplayId();
++        final boolean forceShowNavbar = LineageSettings.System.getIntForUser(
++                mContext.getContentResolver(),
++                LineageSettings.System.FORCE_SHOW_NAVBAR, 0,
++                UserHandle.USER_CURRENT) == 1;
++        final boolean hasNavBar;
++        if (forceShowNavbar) {
++            hasNavBar = true;
++        } else {
++            boolean baseHasNavBar = mContext.getResources().getBoolean(
++                    R.bool.config_showNavigationBar);
++            final String navBarOverride = SystemProperties.get("qemu.hw.mainkeys");
++            if ("1".equals(navBarOverride)) {
++                baseHasNavBar = false;
++            } else if ("0".equals(navBarOverride)) {
++                baseHasNavBar = true;
++            }
++            hasNavBar = baseHasNavBar;
++        }
++        mHasNavBarOrTaskbar.put(displayId, hasNavBar);
++        if (hasNavBar) {
++            updateNavbarForTaskbar();
++        } else {
++            mTaskbarDelegate.destroy();
++            removeNavigationBar(displayId);
++        }
++        mLauncherProxyService.updateSystemUiStateFlags();
++    }
++
+     /** @see #initializeTaskbarIfNecessary() */
+     private boolean updateNavbarForTaskbar() {
+         boolean taskbarShown = initializeTaskbarIfNecessary();
 diff --git a/services/core/java/com/android/server/power/PowerManagerService.java b/services/core/java/com/android/server/power/PowerManagerService.java
 index ff600c7d0..82d181229 100644
 --- a/services/core/java/com/android/server/power/PowerManagerService.java
@@ -57,7 +162,7 @@ index ff600c7d0..82d181229 100644
  
                                  if (!mButtonLightOnKeypressOnly) {
 diff --git a/services/core/java/com/android/server/wm/DisplayPolicy.java b/services/core/java/com/android/server/wm/DisplayPolicy.java
-index b05de11ff..ab2e946eb 100644
+index b05de11ff..dadd2e25a 100644
 --- a/services/core/java/com/android/server/wm/DisplayPolicy.java
 +++ b/services/core/java/com/android/server/wm/DisplayPolicy.java
 @@ -85,10 +85,12 @@ import android.app.ActivityThread;
@@ -124,22 +229,25 @@ index b05de11ff..ab2e946eb 100644
          } else {
              mHasStatusBar = false;
              mHasNavigationBar = mDisplayContent.isSystemDecorationsSupported();
-@@ -732,6 +757,14 @@ public class DisplayPolicy {
+@@ -730,6 +755,17 @@ public class DisplayPolicy {
+         if (mService.mPointerLocationEnabled) {
+             setPointerLocationEnabled(true);
          }
-     }
- 
++        if (mDisplayContent.isDefaultDisplay) {
++            updateSettings();
++        }
++    }
++
 +    public void updateSettings() {
 +        ContentResolver resolver = mContext.getContentResolver();
 +
 +        mForceNavbar = LineageSettings.System.getIntForUser(resolver,
 +                LineageSettings.System.FORCE_SHOW_NAVBAR, 0,
 +                UserHandle.USER_CURRENT) == 1;
-+    }
-+
-     private int getDisplayId() {
-         return mDisplayContent.getDisplayId();
      }
-@@ -780,7 +813,7 @@ public class DisplayPolicy {
+ 
+     private int getDisplayId() {
+@@ -780,7 +816,7 @@ public class DisplayPolicy {
      }
  
      public boolean hasNavigationBar() {
@@ -148,3 +256,22 @@ index b05de11ff..ab2e946eb 100644
      }
  
      void updateHasNavigationBarIfNeeded() {
+@@ -800,7 +836,7 @@ public class DisplayPolicy {
+     }
+ 
+     boolean hasSideGestures() {
+-        return mHasNavigationBar && (mLeftGestureInset > 0 || mRightGestureInset > 0);
++        return hasNavigationBar() && (mLeftGestureInset > 0 || mRightGestureInset > 0);
+     }
+ 
+     public boolean navigationBarCanMove() {
+@@ -1847,6 +1883,9 @@ public class DisplayPolicy {
+     public void switchUser() {
+         updateCurrentUserResources();
+         updateForceShowNavBarSettings();
++        if (mDisplayContent.isDefaultDisplay) {
++            updateSettings();
++        }
+     }
+ 
+     /**
