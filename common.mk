@@ -312,6 +312,7 @@ PRODUCT_COPY_FILES += \
 # -----------------------------------------------------------
 PRODUCT_PACKAGES += \
     fstab.samsungexynos7870 \
+    fstab.samsungexynos7870.ramdisk \
     init.baseband.rc \
     init.power.rc \
     init.samsung.rc \
