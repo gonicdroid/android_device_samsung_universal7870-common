@@ -84,17 +84,18 @@ TARGET_KERNEL_HEADER_ARCH := arm64
 TARGET_KERNEL_SOURCE := kernel/samsung/exynos7870
 TARGET_KERNEL_CLANG_COMPILE := false
 TARGET_KERNEL_LLVM_BINUTILS := false
-# Kernel Toolchain Selection: GCC 12.3 (Preferred) -> Linaro 7.5 -> Stock AOSP GCC 4.9
-ifneq ($(wildcard $(shell pwd)/prebuilts/gcc/linux-x86/aarch64/arm-gnu-12.3/bin/aarch64-none-linux-gnu-gcc),)
-    KERNEL_TOOLCHAIN := $(shell pwd)/prebuilts/gcc/linux-x86/aarch64/arm-gnu-12.3/bin
-    TARGET_KERNEL_CROSS_COMPILE_PREFIX := aarch64-none-linux-gnu-
-else ifneq ($(wildcard $(shell pwd)/prebuilts/gcc/linux-x86/aarch64/linaro-7.5/bin/aarch64-linux-gnu-gcc),)
-    KERNEL_TOOLCHAIN := $(shell pwd)/prebuilts/gcc/linux-x86/aarch64/linaro-7.5/bin
-    TARGET_KERNEL_CROSS_COMPILE_PREFIX := aarch64-linux-gnu-
-else
-    KERNEL_TOOLCHAIN := $(shell pwd)/prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9/bin
-    TARGET_KERNEL_CROSS_COMPILE_PREFIX := aarch64-linux-android-
-endif
+KERNEL_TOOLCHAIN := $(shell pwd)/prebuilts/gcc/linux-x86/aarch64/arm-gnu-12.3/bin
+TARGET_KERNEL_CROSS_COMPILE_PREFIX := aarch64-none-linux-gnu-
+TARGET_KERNEL_LIBC_SYSROOT_USE := host
+KERNEL_CROSS_COMPILE := CROSS_COMPILE="$(KERNEL_TOOLCHAIN)/$(TARGET_KERNEL_CROSS_COMPILE_PREFIX)"
+TARGET_KERNEL_ADDITIONAL_FLAGS += \
+    HOSTCC=clang HOSTCXX=clang++ HOSTLD=ld.lld HOSTAR=llvm-ar \
+    HOSTCFLAGS="-I/usr/include -I/usr/include/x86_64-linux-gnu" \
+    HOSTLDFLAGS="-L/usr/lib/x86_64-linux-gnu -L/usr/lib64 -fuse-ld=lld"
+KERNEL_CC := LLVM=0 LLVM_IAS=0 \
+    CC="$(KERNEL_TOOLCHAIN)/$(TARGET_KERNEL_CROSS_COMPILE_PREFIX)gcc" \
+    LD="$(KERNEL_TOOLCHAIN)/$(TARGET_KERNEL_CROSS_COMPILE_PREFIX)ld" \
+    CFLAGS_MODULE="-fno-pic"
 
 # LIBHWJPEG
 TARGET_USES_UNIVERSAL_LIBHWJPEG := true
