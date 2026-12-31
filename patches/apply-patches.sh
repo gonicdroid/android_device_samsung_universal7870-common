@@ -36,4 +36,5 @@ apply_patch "packages/apps/AudioFX" "${PATCHES_DIR}/0003-packages-apps-AudioFX-d
 apply_patch "hardware/interfaces" "${PATCHES_DIR}/0004-hardware-interfaces-bluetooth-fm-hci-passthrough.patch"
 apply_patch "frameworks/base" "${PATCHES_DIR}/0005-frameworks-base-allow-microg-user-builds.patch"
 apply_patch "frameworks/base" "${PATCHES_DIR}/0006-frameworks-base-force-show-navbar.patch"
+apply_patch "packages/apps/Settings" "${PATCHES_DIR}/0007-packages-apps-Settings-legacy-network-scan-fallback.patch"
 echo "=================================================="
