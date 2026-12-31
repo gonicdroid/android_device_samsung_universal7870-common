@@ -2,6 +2,7 @@
 # Devices
 #
 /dev/mali[0-9]*              u:object_r:gpu_device:s0
+/dev/ion                     u:object_r:ion_device:s0
 
 /dev/bcm2079x                u:object_r:nfc_device:s0
 /dev/sec-nfc                 u:object_r:nfc_device:s0
