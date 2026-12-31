@@ -169,6 +169,7 @@ VENDOR_SECURITY_PATCH := 2023-03-01
 # HWC
 TARGET_USES_VULKAN := false
 $(call soong_config_set_bool,libui,legacy_gralloc,true)
+$(call soong_config_set_bool,libion,legacy_impl,true)
 
 # Verity
 # Only needed for signing
