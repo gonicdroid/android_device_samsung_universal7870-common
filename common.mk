@@ -85,10 +85,6 @@ PRODUCT_PACKAGES += \
     libsecril_shim \
     libsecims_shim
 
-# ConfigStore
-PRODUCT_PACKAGES += \
-    android.hardware.configstore@1.1-service
-
 # VNDK / HIDL Compat
 PRODUCT_PACKAGES += \
     libcrypto-v33 \
@@ -159,12 +155,6 @@ PRODUCT_PACKAGES += \
     libOMX.Exynos.VP8.Encoder \
     libOMX.Exynos.WMV.Decoder \
     libstagefrighthw
-
-# Memtrack
-PRODUCT_PACKAGES += \
-    android.hardware.memtrack@1.0-impl \
-    android.hardware.memtrack@1.0-service \
-    memtrack.exynos7870
 
 # Power
 PRODUCT_PACKAGES += \
