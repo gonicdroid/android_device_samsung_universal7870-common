@@ -22,3 +22,6 @@ vndbinder_use(hal_audio_default)
 
 dontaudit hal_audio_default default_prop:file r_file_perms;
 
+
+# System suspend HAL
+allow hal_audio_default hal_system_suspend_service:service_manager find;
