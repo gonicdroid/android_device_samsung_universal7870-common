@@ -35,10 +35,9 @@ diff --git a/system/btif/src/btif_hf.cc b/system/btif/src/btif_hf.cc
 index 8edc70a..6813b27 100644
 --- a/system/btif/src/btif_hf.cc
 +++ b/system/btif/src/btif_hf.cc
-@@ -65,6 +65,7 @@
+@@ -60,5 +60,6 @@
  #include "include/hardware/bt_hf.h"
  #include "internal_include/bt_target.h"
- #include "main/shim/helpers.h"
 +#include "osi/include/properties.h"
  #include "stack/include/bt_uuid16.h"
  #include "stack/include/btm_client_interface.h"

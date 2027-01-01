@@ -46,8 +46,9 @@ index 3864f18fa..889b2c09d 100644
          mTaskbarDelegate.setDependencies(commandQueue, launcherProxyService,
                  navBarHelper, navigationModeController, sysUiFlagsContainer,
                  dumpManager, autoHideControllerStore.forDisplay(mContext.getDisplayId()),
-@@ -162,6 +170,19 @@ public class NavigationBarControllerImpl implements
-                 taskStackChangeListeners, displayTracker);
+@@ -161,7 +169,20 @@ public class NavigationBarControllerImpl implements
+                 taskStackChangeListeners, displayTracker, displaysWithDecorationsRepositoryCompat,
+                 mainCoroutineDispatcher);
          mIsLargeScreen = isLargeScreen(mContext);
          mIsPhone = determineIfPhone(mContext, deviceStateManager);
 +        final ContentResolver resolver = mContext.getContentResolver();

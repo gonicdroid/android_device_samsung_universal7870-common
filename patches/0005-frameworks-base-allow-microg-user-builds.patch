@@ -4,18 +4,18 @@ Date: Mon, 28 Dec 2026 17:00:00 -0300
 Subject: [PATCH] frameworks/base: Allow microG signature spoofing on user builds
 
 ---
- .../java/com/android/server/pm/ComputerEngine.java            | 4 ----
- 1 file changed, 4 deletions(-)
+ core/java/com/android/internal/content/MicrogUtils.java | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
 
-diff --git a/services/core/java/com/android/server/pm/ComputerEngine.java b/services/core/java/com/android/server/pm/ComputerEngine.java
---- a/services/core/java/com/android/server/pm/ComputerEngine.java
-+++ b/services/core/java/com/android/server/pm/ComputerEngine.java
-@@ -1615,8 +1615,4 @@
- 
-     public static boolean isMicrogSigned(AndroidPackage p) {
--        if (!isDebuggable()) {
--            return false;
--        }
--
-         // Allowlist the following apps:
-         // * com.android.vending - microG Companion
+diff --git a/core/java/com/android/internal/content/MicrogUtils.java b/core/java/com/android/internal/content/MicrogUtils.java
+--- a/core/java/com/android/internal/content/MicrogUtils.java
++++ b/core/java/com/android/internal/content/MicrogUtils.java
+@@ -47,7 +47,7 @@
+      */
+     public static boolean isMicrogSigned(@NonNull AndroidPackage pkg) {
+         SigningDetails signingDetails = pkg.getSigningDetails();
+-        return isDebuggable() && isMicrogPackageName(pkg.getPackageName())
++        return isMicrogPackageName(pkg.getPackageName())
+                 && signingDetails != null
+                 && Signature.areExactMatch(signingDetails, new Signature[]{REAL_SIGNATURE});
+     }
