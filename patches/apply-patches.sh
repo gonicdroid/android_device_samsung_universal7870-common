@@ -37,4 +37,5 @@ apply_patch "hardware/interfaces" "${PATCHES_DIR}/0004-hardware-interfaces-bluet
 apply_patch "frameworks/base" "${PATCHES_DIR}/0005-frameworks-base-allow-microg-user-builds.patch"
 apply_patch "frameworks/base" "${PATCHES_DIR}/0006-frameworks-base-force-show-navbar.patch"
 apply_patch "packages/apps/Settings" "${PATCHES_DIR}/0007-packages-apps-Settings-legacy-network-scan-fallback.patch"
+apply_patch "packages/providers/MediaProvider" "${PATCHES_DIR}/0008-packages-providers-MediaProvider-fix-arm32-jni-types.patch"
 echo "=================================================="
